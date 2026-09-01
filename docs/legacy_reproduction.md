@@ -227,3 +227,7 @@ legend("topright",
        pch = c(1, 3, 4),
        bty = "n")
 AME_HueFlood25_dataMerge_20251202_v1.r…]()
+
+#output
+[HueMapAddedTraining_Flood2025.tif](https://github.com/user-attachments/files/31713901/HueMapAddedTraining_Flood2025.tif)
+
