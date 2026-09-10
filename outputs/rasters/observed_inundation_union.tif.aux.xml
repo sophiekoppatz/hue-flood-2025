@@ -1,0 +1,11 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>1 evaluated/no detection;2 detected on &gt;=1 date;3 never eligible</Description>
+    <CategoryNames>
+      <Category>Outside study area</Category>
+      <Category>Ever evaluated: no detection</Category>
+      <Category>Detected at least once</Category>
+      <Category>Never eligible</Category>
+    </CategoryNames>
+  </PAMRasterBand>
+</PAMDataset>

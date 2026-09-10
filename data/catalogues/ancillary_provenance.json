@@ -1,0 +1,95 @@
+{
+  "created_utc": "2026-09-09T10:38:37.875935+00:00",
+  "source": "Microsoft Planetary Computer public STAC / signed COG range reads",
+  "query_bbox_wgs84": [
+    107.0306602362337,
+    15.98809145739722,
+    108.20311579197009,
+    16.74698739775112
+  ],
+  "grid": {
+    "crs": "EPSG:32648",
+    "resolution_m": 20,
+    "bounds": [
+      717300,
+      1770240,
+      841580,
+      1852680
+    ],
+    "width": 6214,
+    "height": 4122,
+    "transform": [
+      717300,
+      20,
+      0,
+      1852680,
+      0,
+      -20
+    ],
+    "nodata": -9999
+  },
+  "dem_collection": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30",
+  "dem_items": [
+    "Copernicus_DSM_COG_10_N16_00_E108_00_DEM",
+    "Copernicus_DSM_COG_10_N16_00_E107_00_DEM",
+    "Copernicus_DSM_COG_10_N15_00_E108_00_DEM",
+    "Copernicus_DSM_COG_10_N15_00_E107_00_DEM"
+  ],
+  "worldcover_collection": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/esa-worldcover",
+  "worldcover_items": [
+    "ESA_WorldCover_10m_2021_v200_N15E108",
+    "ESA_WorldCover_10m_2021_v200_N15E105"
+  ],
+  "outputs": [
+    {
+      "path": "data/processed/ancillary/elevation_20m.tif",
+      "sha256": "2b86ef6d5f14c510aa1fdd3a5d3861741a3dba09b02e1772282c97a9d155ff55",
+      "bytes": 49933917,
+      "valid_aoi_pixels": 12368872,
+      "missing_aoi_pixels": 0,
+      "valid_aoi_min": -41.52726745605469,
+      "valid_aoi_max": 1814.17626953125
+    },
+    {
+      "path": "data/processed/ancillary/slope_degrees_20m.tif",
+      "sha256": "490b8792ebcfb5a03c3e12e08ccf8a2dd048c0d4e2c00147536389eaba787d35",
+      "bytes": 58490244,
+      "valid_aoi_pixels": 12368872,
+      "missing_aoi_pixels": 0,
+      "valid_aoi_min": 0.0,
+      "valid_aoi_max": 72.73883819580078
+    },
+    {
+      "path": "data/processed/ancillary/worldcover_2021_20m.tif",
+      "sha256": "81d109cb2966c124d57cb842d52cc0f57440e6ca1c9ee301c2de21cb7fbb82bd",
+      "bytes": 1002881,
+      "valid_aoi_pixels": 12368872,
+      "missing_aoi_pixels": 0,
+      "valid_aoi_min": 10.0,
+      "valid_aoi_max": 95.0,
+      "aoi_classes_pixels": {
+        "10": 9236043,
+        "20": 2941,
+        "30": 613698,
+        "40": 891685,
+        "50": 383073,
+        "60": 222941,
+        "80": 923140,
+        "90": 95350,
+        "95": 1
+      }
+    }
+  ],
+  "processing": [
+    "Elevation: GLO30 COG windows mosaicked and bilinearly warped to 20m UTM48N.",
+    "Slope: Horn derivative in degrees of the projected elevation; metre horizontal and vertical units.",
+    "WorldCover 2021 v200 classes: nearest-neighbour warp; class 80 permanent water, 40 cropland, 50 built-up.",
+    "Full rectangular grid retained; commune_id_20m.tif defines the study-area analysis mask."
+  ],
+  "limitations": [
+    "Copernicus DEM is a digital surface model, affected by buildings and canopy.",
+    "Native elevation spacing is approximately 30m; output 20m cells are interpolated.",
+    "WorldCover reference year is 2021, four years before the floods; class labels are not 2025 observations.",
+    "A slope threshold is a screening rule, not a complete SAR layover/shadow correction."
+  ]
+}

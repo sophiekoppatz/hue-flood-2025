@@ -1,0 +1,8 @@
+# Only transient local state; scientific data, intermediates and results are included.
+__pycache__/
+*.py[cod]
+work/
+*.sr.lock
+*.partial.tif
+*.gpkg-wal
+*.gpkg-shm

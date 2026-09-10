@@ -1,0 +1,288 @@
+[
+  {
+    "key": "2025-08-03_sentinel-1c_r18",
+    "datetime_utc": "2025-08-03T22:43:00.250350Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20250803T224314_20250803T224339_003514_rtc",
+      "S1C_IW_GRDH_1SDV_20250803T224245_20250803T224314_003514_rtc"
+    ]
+  },
+  {
+    "key": "2025-08-09_sentinel-1a_r18",
+    "datetime_utc": "2025-08-09T22:43:58.850980Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20250809T224413_20250809T224438_060465_rtc",
+      "S1A_IW_GRDH_1SDV_20250809T224344_20250809T224413_060465_rtc"
+    ]
+  },
+  {
+    "key": "2025-08-12_sentinel-1a_r55",
+    "datetime_utc": "2025-08-12T10:56:56.769733Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "baseline",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20250812T105709_20250812T105734_060502_rtc",
+      "S1A_IW_GRDH_1SDV_20250812T105644_20250812T105709_060502_rtc"
+    ]
+  },
+  {
+    "key": "2025-08-15_sentinel-1c_r18",
+    "datetime_utc": "2025-08-15T22:43:00.741686Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20250815T224315_20250815T224340_003689_0075F9_rtc",
+      "S1C_IW_GRDH_1SDV_20250815T224246_20250815T224315_003689_0075F9_rtc"
+    ]
+  },
+  {
+    "key": "2025-08-21_sentinel-1a_r18",
+    "datetime_utc": "2025-08-21T22:43:58.869366Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20250821T224413_20250821T224438_060640_078B58_rtc",
+      "S1A_IW_GRDH_1SDV_20250821T224344_20250821T224413_060640_078B58_rtc"
+    ]
+  },
+  {
+    "key": "2025-08-24_sentinel-1a_r55",
+    "datetime_utc": "2025-08-24T10:56:56.961427Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "baseline",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20250824T105709_20250824T105734_060677_078CC7_rtc",
+      "S1A_IW_GRDH_1SDV_20250824T105644_20250824T105709_060677_078CC7_rtc"
+    ]
+  },
+  {
+    "key": "2025-08-27_sentinel-1c_r18",
+    "datetime_utc": "2025-08-27T22:43:01.246631Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20250827T224315_20250827T224340_003864_007B37_rtc",
+      "S1C_IW_GRDH_1SDV_20250827T224246_20250827T224315_003864_007B37_rtc"
+    ]
+  },
+  {
+    "key": "2025-09-02_sentinel-1a_r18",
+    "datetime_utc": "2025-09-02T22:43:58.923839Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20250902T224413_20250902T224438_060815_079240_rtc",
+      "S1A_IW_GRDH_1SDV_20250902T224344_20250902T224413_060815_079240_rtc"
+    ]
+  },
+  {
+    "key": "2025-09-05_sentinel-1a_r55",
+    "datetime_utc": "2025-09-05T10:56:56.983252Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "baseline",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20250905T105709_20250905T105734_060852_0793B5_rtc",
+      "S1A_IW_GRDH_1SDV_20250905T105644_20250905T105709_060852_0793B5_rtc"
+    ]
+  },
+  {
+    "key": "2025-09-08_sentinel-1c_r18",
+    "datetime_utc": "2025-09-08T22:43:01.848033Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20250908T224316_20250908T224341_004039_008080_rtc",
+      "S1C_IW_GRDH_1SDV_20250908T224247_20250908T224316_004039_008080_rtc"
+    ]
+  },
+  {
+    "key": "2025-09-14_sentinel-1a_r18",
+    "datetime_utc": "2025-09-14T22:43:59.399549Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "baseline",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20250914T224413_20250914T224438_060990_079945_rtc",
+      "S1A_IW_GRDH_1SDV_20250914T224344_20250914T224413_060990_079945_rtc"
+    ]
+  },
+  {
+    "key": "2025-10-02_sentinel-1c_r18",
+    "datetime_utc": "2025-10-02T22:43:02.032962Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20251002T224316_20251002T224341_004389_008B25_rtc",
+      "S1C_IW_GRDH_1SDV_20251002T224247_20251002T224316_004389_008B25_rtc"
+    ]
+  },
+  {
+    "key": "2025-10-08_sentinel-1a_r18",
+    "datetime_utc": "2025-10-08T22:44:00.159734Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251008T224414_20251008T224439_061340_07A75A_rtc",
+      "S1A_IW_GRDH_1SDV_20251008T224345_20251008T224414_061340_07A75A_rtc"
+    ]
+  },
+  {
+    "key": "2025-10-11_sentinel-1a_r55",
+    "datetime_utc": "2025-10-11T10:56:58.133498Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251011T105710_20251011T105735_061377_07A8D5_rtc",
+      "S1A_IW_GRDH_1SDV_20251011T105645_20251011T105710_061377_07A8D5_rtc"
+    ]
+  },
+  {
+    "key": "2025-10-14_sentinel-1c_r18",
+    "datetime_utc": "2025-10-14T22:43:02.082432Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20251014T224316_20251014T224341_004564_009072_rtc",
+      "S1C_IW_GRDH_1SDV_20251014T224247_20251014T224316_004564_009072_rtc"
+    ]
+  },
+  {
+    "key": "2025-10-20_sentinel-1a_r18",
+    "datetime_utc": "2025-10-20T22:43:59.802330Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251020T224414_20251020T224439_061515_07AE61_rtc",
+      "S1A_IW_GRDH_1SDV_20251020T224345_20251020T224414_061515_07AE61_rtc"
+    ]
+  },
+  {
+    "key": "2025-10-23_sentinel-1a_r55",
+    "datetime_utc": "2025-10-23T10:56:54.859839Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251023T105707_20251023T105732_061552_07AFDF_rtc",
+      "S1A_IW_GRDH_1SDV_20251023T105642_20251023T105707_061552_07AFDF_rtc"
+    ]
+  },
+  {
+    "key": "2025-10-26_sentinel-1c_r18",
+    "datetime_utc": "2025-10-26T22:43:02.101265Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20251026T224316_20251026T224341_004739_0095BE_rtc",
+      "S1C_IW_GRDH_1SDV_20251026T224247_20251026T224316_004739_0095BE_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-01_sentinel-1a_r18",
+    "datetime_utc": "2025-11-01T22:43:59.523899Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251101T224414_20251101T224439_061690_07B563_rtc",
+      "S1A_IW_GRDH_1SDV_20251101T224345_20251101T224414_061690_07B563_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-04_sentinel-1a_r55",
+    "datetime_utc": "2025-11-04T10:56:57.342960Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251104T105709_20251104T105734_061727_07B6CD_rtc",
+      "S1A_IW_GRDH_1SDV_20251104T105644_20251104T105709_061727_07B6CD_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-07_sentinel-1c_r18",
+    "datetime_utc": "2025-11-07T22:43:01.694038Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20251107T224316_20251107T224341_004914_009B79_rtc",
+      "S1C_IW_GRDH_1SDV_20251107T224247_20251107T224316_004914_009B79_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-13_sentinel-1a_r18",
+    "datetime_utc": "2025-11-13T22:43:58.645087Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251113T224413_20251113T224438_061865_07BC25_rtc",
+      "S1A_IW_GRDH_1SDV_20251113T224344_20251113T224413_061865_07BC25_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-16_sentinel-1a_r55",
+    "datetime_utc": "2025-11-16T10:56:56.591440Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251116T105709_20251116T105734_061902_07BD95_rtc",
+      "S1A_IW_GRDH_1SDV_20251116T105644_20251116T105709_061902_07BD95_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-19_sentinel-1c_r18",
+    "datetime_utc": "2025-11-19T22:43:01.531847Z",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1C_IW_GRDH_1SDV_20251119T224316_20251119T224341_005089_00A153_rtc",
+      "S1C_IW_GRDH_1SDV_20251119T224246_20251119T224316_005089_00A153_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-25_sentinel-1a_r18",
+    "datetime_utc": "2025-11-25T22:43:57.852381Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 18,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251125T224412_20251125T224437_062040_07C2F4_rtc",
+      "S1A_IW_GRDH_1SDV_20251125T224343_20251125T224412_062040_07C2F4_rtc"
+    ]
+  },
+  {
+    "key": "2025-11-28_sentinel-1a_r55",
+    "datetime_utc": "2025-11-28T10:56:55.582760Z",
+    "platform": "sentinel-1a",
+    "relative_orbit": 55,
+    "role": "event",
+    "item_ids": [
+      "S1A_IW_GRDH_1SDV_20251128T105708_20251128T105733_062077_07C46D_rtc",
+      "S1A_IW_GRDH_1SDV_20251128T105643_20251128T105708_062077_07C46D_rtc"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>1 evaluated/no detection;2 inundation;3 water;4 slope;5 missing baseline/ancillary;6 missing event</Description>
+    <CategoryNames>
+      <Category>Outside study area</Category>
+      <Category>Evaluated: no detection</Category>
+      <Category>Inundation detected</Category>
+      <Category>Historical or baseline water</Category>
+      <Category>Steep terrain</Category>
+      <Category>Insufficient baseline/ancillary</Category>
+      <Category>No event observation</Category>
+    </CategoryNames>
+  </PAMRasterBand>
+</PAMDataset>

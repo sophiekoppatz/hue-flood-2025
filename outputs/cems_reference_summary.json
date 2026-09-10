@@ -1,0 +1,39 @@
+{
+  "status": "official reference polygons clipped to supplied study boundary",
+  "not_ground_truth": true,
+  "original_product_urls": {
+    "EMSR848_AOI07_DEL_PRODUCT_v1": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR848/AOI07/DEL_PRODUCT/EMSR848_AOI07_DEL_PRODUCT_v1.zip",
+    "EMSR848_AOI04_DEL_MONIT01_v1": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR848/AOI04/DEL_MONIT01/EMSR848_AOI04_DEL_MONIT01_v1.zip",
+    "EMSR848_AOI04_DEL_MONIT02_v1": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR848/AOI04/DEL_MONIT02/EMSR848_AOI04_DEL_MONIT02_v1.zip"
+  },
+  "dates": [
+    {
+      "date_utc": "2025-10-26",
+      "date_vietnam": "2025-10-27",
+      "observed_flood_km2": 312.3877713602597,
+      "commune_sum_km2": 312.38777136025567,
+      "analysed_study_km2": 3878.4699990513
+    },
+    {
+      "date_utc": "2025-11-01",
+      "date_vietnam": "2025-11-02",
+      "observed_flood_km2": 262.8711515373083,
+      "commune_sum_km2": 262.8711515373059,
+      "analysed_study_km2": 3878.4699990513163
+    },
+    {
+      "date_utc": "2025-11-04",
+      "date_vietnam": "2025-11-04",
+      "observed_flood_km2": 265.6029275498296,
+      "commune_sum_km2": 265.60292754983277,
+      "analysed_study_km2": 3878.4699990513
+    }
+  ],
+  "commune_rows": 120,
+  "notes": [
+    "Observed flooded area keeps the source classification; it is not a locally inferred threshold map.",
+    "All dates cover 78.39 percent of the user study boundary. Outside assessment coverage is unassessed.",
+    "CEMS date metadata inconsistencies are documented in data/reference/reference_inventory.json; catalogue times are supplied here.",
+    "No combination with modelled extents, maximum extents or flood depth is made."
+  ]
+}

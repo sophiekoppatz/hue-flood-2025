@@ -1,0 +1,698 @@
+{
+  "downloaded_at_utc": "2026-09-09T10:35:31.164100+00:00",
+  "cems_metadata_api": "https://mapping.emergency.copernicus.eu/backend/dashboard-api/public-activations/?code=EMSR848",
+  "study_area_km2": 4947.5242572041925,
+  "purpose": "Independent-analyst corroboration; satellite-derived products are not field truth.",
+  "products": [
+    {
+      "id": "EMSR848_AOI07_DEL_PRODUCT_v1",
+      "url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR848/AOI07/DEL_PRODUCT/EMSR848_AOI07_DEL_PRODUCT_v1.zip",
+      "archive_bytes": 32303843,
+      "sha256": "c58140ffceaa1027cd8abd0c2830e554a7647543a4f48b3cee8baefb1c31f213",
+      "layers": [
+        {
+          "path": "data/reference/EMSR848_AOI07_DEL_PRODUCT_v1/EMSR848_AOI07_DEL_PRODUCT_areaOfInterestA_v1.shp",
+          "features": 1,
+          "fields": [
+            "emsr_id",
+            "glide_no",
+            "area_id",
+            "locality",
+            "map_type"
+          ],
+          "bbox_wgs84": [
+            107.14536287,
+            16.06078729,
+            108.11782098,
+            16.71365889
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 4276.853546579339,
+          "sum_feature_area_clipped_to_study_km2": 3878.469999051308,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "emsr_id": "EMSR848",
+              "glide_no": "FL-2025-000198-VNM",
+              "area_id": "07",
+              "locality": "Xu Hue",
+              "map_type": "Delineation"
+            }
+          ]
+        },
+        {
+          "path": "data/reference/EMSR848_AOI07_DEL_PRODUCT_v1/EMSR848_AOI07_DEL_PRODUCT_imageFootprintA_v1.shp",
+          "features": 3,
+          "fields": [
+            "obj_type",
+            "or_src_id"
+          ],
+          "bbox_wgs84": [
+            105.52616712,
+            14.70762271,
+            108.85207901,
+            18.290410650000002
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 136707.9006381957,
+          "sum_feature_area_clipped_to_study_km2": 10196.643108684164,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 1
+            },
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 2
+            },
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 3
+            }
+          ]
+        },
+        {
+          "path": "data/reference/EMSR848_AOI07_DEL_PRODUCT_v1/EMSR848_AOI07_DEL_PRODUCT_observedEventA_v1.shp",
+          "features": 869,
+          "fields": [
+            "event_type",
+            "obj_desc",
+            "det_method",
+            "notation",
+            "dmg_src_id",
+            "area"
+          ],
+          "bbox_wgs84": [
+            107.31166109,
+            16.20328396,
+            108.10874890000001,
+            16.70926011
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 313.5109195352741,
+          "sum_feature_area_clipped_to_study_km2": 312.38777136024925,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 3,
+              "area": 28.070314
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 3,
+              "area": 4.384081
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 3,
+              "area": 0.793984
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 3,
+              "area": 3.570537
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 3,
+              "area": 0.689863
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        {
+          "source_nam": "Open Street Map",
+          "src_date": "30/10/2025",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Pre-event",
+          "src_id": 994
+        },
+        {
+          "source_nam": "Not Applicable",
+          "src_date": "Not Applicable",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Not Applicable",
+          "src_id": 997
+        },
+        {
+          "source_nam": "GlobeLand30",
+          "src_date": "2020",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Pre-event",
+          "src_id": 986
+        },
+        {
+          "source_nam": "FABDEM",
+          "src_date": "2020",
+          "source_tm": "Not Applicable",
+          "sensor_res": "30.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 981
+        },
+        {
+          "source_nam": "Sentinel-2",
+          "src_date": "24/04/2025",
+          "source_tm": "T03:27:00Z",
+          "sensor_res": "10.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 1
+        },
+        {
+          "source_nam": "Sentinel-2",
+          "src_date": "14/08/2025",
+          "source_tm": "T03:17:00Z",
+          "sensor_res": "10.0 m",
+          "eventphase": "Pre.event",
+          "src_id": 2
+        },
+        {
+          "source_nam": "Sentinel-1",
+          "src_date": "26/10/2025",
+          "source_tm": "T22:43:00Z",
+          "sensor_res": "20.0 m",
+          "eventphase": "Post-event",
+          "src_id": 3
+        }
+      ],
+      "coverage": {
+        "post_event_source_ids": [
+          "3"
+        ],
+        "post_event_image_intersection_study_km2": 4935.092815149908,
+        "cems_analysis_intersection_study_km2": 3878.469999051301,
+        "study_coverage_percent": 78.39213710582179,
+        "coverage_geojson": "data/reference/EMSR848_AOI07_DEL_PRODUCT_v1/post_event_analysis_coverage.geojson"
+      }
+    },
+    {
+      "id": "EMSR848_AOI04_DEL_MONIT01_v1",
+      "url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR848/AOI04/DEL_MONIT01/EMSR848_AOI04_DEL_MONIT01_v1.zip",
+      "archive_bytes": 24907877,
+      "sha256": "df05770ca38128cd41faa61abbebad5688534df62c6ebb5d9cb297b217b45131",
+      "layers": [
+        {
+          "path": "data/reference/EMSR848_AOI04_DEL_MONIT01_v1/EMSR848_AOI04_DEL_MONIT01_areaOfInterestA_v1.shp",
+          "features": 1,
+          "fields": [
+            "emsr_id",
+            "glide_no",
+            "area_id",
+            "locality",
+            "map_type"
+          ],
+          "bbox_wgs84": [
+            107.14536287,
+            16.06078729,
+            108.11782098,
+            16.71365889
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 4276.853546579339,
+          "sum_feature_area_clipped_to_study_km2": 3878.469999051308,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "emsr_id": "EMSR848",
+              "glide_no": "FL-2025-000198-VNM",
+              "area_id": "04",
+              "locality": "Hue",
+              "map_type": "Delineation-Monit01"
+            }
+          ]
+        },
+        {
+          "path": "data/reference/EMSR848_AOI04_DEL_MONIT01_v1/EMSR848_AOI04_DEL_MONIT01_imageFootprintA_v1.shp",
+          "features": 3,
+          "fields": [
+            "obj_type",
+            "or_src_id"
+          ],
+          "bbox_wgs84": [
+            105.59409152,
+            15.05924236,
+            108.85207901,
+            17.17632825
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 88203.9944159822,
+          "sum_feature_area_clipped_to_study_km2": 10185.766111302333,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 1
+            },
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 2
+            },
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 4
+            }
+          ]
+        },
+        {
+          "path": "data/reference/EMSR848_AOI04_DEL_MONIT01_v1/EMSR848_AOI04_DEL_MONIT01_observedEventA_v1.shp",
+          "features": 302,
+          "fields": [
+            "event_type",
+            "obj_desc",
+            "det_method",
+            "notation",
+            "dmg_src_id",
+            "area"
+          ],
+          "bbox_wgs84": [
+            107.31620751,
+            16.2561225,
+            108.02741586,
+            16.69043595
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 263.08393149249787,
+          "sum_feature_area_clipped_to_study_km2": 262.8711515373005,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 4,
+              "area": 122.432758
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 4,
+              "area": 12.179049
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 4,
+              "area": 2.755251
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 4,
+              "area": 6.070172
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 4,
+              "area": 1.824092
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        {
+          "source_nam": "Open Street Map",
+          "src_date": "Not Applicable",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Pre-event",
+          "src_id": 994
+        },
+        {
+          "source_nam": "Not Applicable",
+          "src_date": "Not Applicable",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Not Applicable",
+          "src_id": 997
+        },
+        {
+          "source_nam": "GlobeLand30",
+          "src_date": "2020",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Pre-event",
+          "src_id": 986
+        },
+        {
+          "source_nam": "FABDEM",
+          "src_date": "2020",
+          "source_tm": "Not Applicable",
+          "sensor_res": "30.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 981
+        },
+        {
+          "source_nam": "Sentinel-2",
+          "src_date": "24/04/2025",
+          "source_tm": "T03:27:00Z",
+          "sensor_res": "10.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 1
+        },
+        {
+          "source_nam": "Sentinel-2",
+          "src_date": "18/08/2025",
+          "source_tm": "T03:17:00Z",
+          "sensor_res": "10.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 2
+        },
+        {
+          "source_nam": "Sentinel-1",
+          "src_date": "01/11/2025",
+          "source_tm": "T22:44:00Z",
+          "sensor_res": "20.0 m",
+          "eventphase": "Post-event",
+          "src_id": 4
+        }
+      ],
+      "coverage": {
+        "post_event_source_ids": [
+          "4"
+        ],
+        "post_event_image_intersection_study_km2": 4924.215817768077,
+        "cems_analysis_intersection_study_km2": 3878.4699990513122,
+        "study_coverage_percent": 78.39213710582202,
+        "coverage_geojson": "data/reference/EMSR848_AOI04_DEL_MONIT01_v1/post_event_analysis_coverage.geojson"
+      }
+    },
+    {
+      "id": "EMSR848_AOI04_DEL_MONIT02_v1",
+      "url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR848/AOI04/DEL_MONIT02/EMSR848_AOI04_DEL_MONIT02_v1.zip",
+      "archive_bytes": 28442773,
+      "sha256": "fbf21a5d767c298c55f0045a25b56c25a6fbc1039c960a6b147a5e0d83e32cde",
+      "layers": [
+        {
+          "path": "data/reference/EMSR848_AOI04_DEL_MONIT02_v1/EMSR848_AOI04_DEL_MONIT02_areaOfInterestA_v1.shp",
+          "features": 1,
+          "fields": [
+            "emsr_id",
+            "glide_no",
+            "area_id",
+            "locality",
+            "map_type"
+          ],
+          "bbox_wgs84": [
+            107.14536287,
+            16.06078729,
+            108.11782098,
+            16.71365889
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 4276.853546579339,
+          "sum_feature_area_clipped_to_study_km2": 3878.469999051308,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "emsr_id": "EMSR848",
+              "glide_no": "FL-2025-000198-VNM",
+              "area_id": "04",
+              "locality": "Hue",
+              "map_type": "Delineation-Monit02"
+            }
+          ]
+        },
+        {
+          "path": "data/reference/EMSR848_AOI04_DEL_MONIT02_v1/EMSR848_AOI04_DEL_MONIT02_imageFootprintA_v1.shp",
+          "features": 3,
+          "fields": [
+            "obj_type",
+            "or_src_id"
+          ],
+          "bbox_wgs84": [
+            106.76639874,
+            15.03388421,
+            109.68920222,
+            18.4805344
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 131176.61362961776,
+          "sum_feature_area_clipped_to_study_km2": 10097.996077959651,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 1
+            },
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 2
+            },
+            {
+              "obj_type": "Image Footprint",
+              "or_src_id": 5
+            }
+          ]
+        },
+        {
+          "path": "data/reference/EMSR848_AOI04_DEL_MONIT02_v1/EMSR848_AOI04_DEL_MONIT02_observedEventA_v1.shp",
+          "features": 937,
+          "fields": [
+            "event_type",
+            "obj_desc",
+            "det_method",
+            "notation",
+            "dmg_src_id",
+            "area"
+          ],
+          "bbox_wgs84": [
+            107.30207999,
+            16.0855812,
+            108.06447563,
+            16.69860908
+          ],
+          "source_crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+          "sum_feature_area_km2": 266.5128711362788,
+          "sum_feature_area_clipped_to_study_km2": 265.60292754982845,
+          "invalid_geometries_repaired_for_area": 0,
+          "attribute_examples": [
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 5,
+              "area": 0.279876
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 5,
+              "area": 0.359843
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 5,
+              "area": 4.199874
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 5,
+              "area": 2.181145
+            },
+            {
+              "event_type": "5-Flood",
+              "obj_desc": "Coastal flood",
+              "det_method": "Semi-automatic extraction",
+              "notation": "Flooded area",
+              "dmg_src_id": 5,
+              "area": 4.643732
+            }
+          ]
+        }
+      ],
+      "source_rows": [
+        {
+          "source_nam": "Open Street Map",
+          "src_date": "Not Applicable",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Pre-event",
+          "src_id": 994
+        },
+        {
+          "source_nam": "Not Applicable",
+          "src_date": "Not Applicable",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Not Applicable",
+          "src_id": 997
+        },
+        {
+          "source_nam": "GlobeLand30",
+          "src_date": "2020",
+          "source_tm": "Not Applicable",
+          "sensor_res": "Not Applicable",
+          "eventphase": "Pre-event",
+          "src_id": 986
+        },
+        {
+          "source_nam": "FABDEM",
+          "src_date": "2020",
+          "source_tm": "Not Applicable",
+          "sensor_res": "30.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 981
+        },
+        {
+          "source_nam": "Sentinel-2",
+          "src_date": "24/04/2025",
+          "source_tm": "T03:27:00Z",
+          "sensor_res": "10.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 1
+        },
+        {
+          "source_nam": "Sentinel-2",
+          "src_date": "14/08/2025",
+          "source_tm": "T03:17:00Z",
+          "sensor_res": "10.0 m",
+          "eventphase": "Pre-event",
+          "src_id": 2
+        },
+        {
+          "source_nam": "Sentinel-1",
+          "src_date": "04/11/2025",
+          "source_tm": "T10:57:00Z",
+          "sensor_res": "20.0 m",
+          "eventphase": "Post-event",
+          "src_id": 5
+        }
+      ],
+      "coverage": {
+        "post_event_source_ids": [
+          "5"
+        ],
+        "post_event_image_intersection_study_km2": 4836.445784425396,
+        "cems_analysis_intersection_study_km2": 3878.469999051301,
+        "study_coverage_percent": 78.39213710582179,
+        "coverage_geojson": "data/reference/EMSR848_AOI04_DEL_MONIT02_v1/post_event_analysis_coverage.geojson"
+      }
+    },
+    {
+      "id": "AIT-VAP001-VNM",
+      "url": "https://sentinel-asia.org/EO/2025/article20251026VN/AIT/AIT-VAP001-VNM.zip",
+      "archive_bytes": 770954,
+      "sha256": "6b3db5d4ace9e0ab1f715789e7f5ff51b0e7b8fa50521b502402a74d4110bd4d",
+      "layers": [
+        {
+          "path": "data/reference/AIT-VAP001-VNM/AIT-VAP001-VNM/AIT-VAP001-VNM.shp",
+          "features": 4112,
+          "fields": [
+            "Id",
+            "gridcode",
+            "Field",
+            "Shape_Leng",
+            "Shape_Area"
+          ],
+          "bbox_wgs84": [
+            106.55186068243043,
+            13.816858439208431,
+            109.25145386503499,
+            17.442597350446547
+          ],
+          "source_crs_wkt": "COMPD_CS[\"WGS 84 / UTM zone 48N + EGM96 height\",PROJCS[\"WGS 84 / UTM zone 48N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",105],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32648\"]],VERT_CS[\"EGM96 height\",VERT_DATUM[\"EGM96 geoid\",2005,AUTHORITY[\"EPSG\",\"5171\"]],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5773\"]]]",
+          "sum_feature_area_km2": 364.3272983813111,
+          "sum_feature_area_clipped_to_study_km2": 92.85695338480996,
+          "invalid_geometries_repaired_for_area": 258,
+          "attribute_examples": [
+            {
+              "Id": 19382,
+              "gridcode": 1,
+              "Field": 0.01625,
+              "Shape_Leng": 799.999999987,
+              "Shape_Area": 16249.9999996
+            },
+            {
+              "Id": 19406,
+              "gridcode": 1,
+              "Field": 0.0118750000003,
+              "Shape_Leng": 500.000000013,
+              "Shape_Area": 11875.0000006
+            },
+            {
+              "Id": 19552,
+              "gridcode": 1,
+              "Field": 0.0299999999998,
+              "Shape_Leng": 1150.0,
+              "Shape_Area": 29999.9999996
+            },
+            {
+              "Id": 20083,
+              "gridcode": 1,
+              "Field": 0.0431249999999,
+              "Shape_Leng": 1450.0,
+              "Shape_Area": 43124.9999993
+            },
+            {
+              "Id": 20168,
+              "gridcode": 1,
+              "Field": 0.0375000000006,
+              "Shape_Leng": 1400.0,
+              "Shape_Area": 37500.0000007
+            }
+          ]
+        }
+      ],
+      "source_rows": [],
+      "satellite": "ALOS-2",
+      "acquisition_date": "2025-11-02",
+      "baseline_date": "2025-05-04",
+      "provider": "Asian Institute of Technology (AIT), distributed through Sentinel Asia"
+    }
+  ],
+  "issues": [
+    "CEMS AOI07 API gives 2025-10-26T23:43; its source DBF gives 2025-10-26T22:43Z. Confirm against native Sentinel catalogue.",
+    "CEMS AOI04 MONIT01 API gives 2025-11-01T22:43; its source DBF and raster filename give 22:44. Confirm against native Sentinel catalogue.",
+    "CEMS AOI07 source XML contains copied AOI04 identifiers and other-area bounds; prefer source DBF and imagery catalogue.",
+    "Observed, modelled, maximum flood extent, and flood-depth layers have different semantics; compare observedEventA only.",
+    "CEMS products based on Sentinel-1 may share source observations with this analysis; this is corroboration, not independent truth.",
+    "Image footprints can include pre-event images; join or_src_id with source table and use post-event only.",
+    "Area summaries are sums of features, so overlapping image footprints must be unioned before coverage calculations.",
+    "AIT product is ALOS-2 observed 2 November 2025, a different sensor; its footprint is not supplied by its vector ZIP.",
+    "AIT source polygons include self-intersections. MakeValid was applied only in memory for reported areas; original downloads are preserved."
+  ],
+  "primary_sources": [
+    "https://mapping.emergency.copernicus.eu/activations/EMSR848/",
+    "https://sentinel-asia.org/EO/2025/article20251026VN.html",
+    "https://sentinel-asia.org/EO/2025/article20251119VN.html"
+  ]
+}

@@ -1,0 +1,4 @@
+﻿platform,relative_orbit,held_out_date_utc,training_dates,eligible_km2,background_detection_km2,background_detection_pct_of_eligible,interpretation
+sentinel-1a,18,2025-09-14T22:43:59.399549Z,2025-08-09;2025-08-21;2025-09-02,1300.4728,0.0048000000000000004,0.00036909653166140806,"Background change diagnostic; not known-dry truth, not an accuracy estimate"
+sentinel-1a,55,2025-09-05T10:56:56.983252Z,2025-08-12;2025-08-24,1296.6252,0.08120000000000001,0.006262411065279311,"Background change diagnostic; not known-dry truth, not an accuracy estimate"
+sentinel-1c,18,2025-09-08T22:43:01.848033Z,2025-08-03;2025-08-15;2025-08-27,1294.8064000000002,0.5176000000000001,0.03997508816762104,"Background change diagnostic; not known-dry truth, not an accuracy estimate"

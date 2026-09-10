@@ -1,0 +1,9 @@
+{
+  "python": "3.13.7 | packaged by Anaconda, Inc. | (main, Sep 11 2025, 16:13:29) [MSC v.1938 64 bit (AMD64)]",
+  "system": "Windows-11-10.0.26200-SP0",
+  "gdal": "3110323",
+  "numpy": "2.2.0",
+  "scipy": "1.14.1",
+  "matplotlib": "3.9.4",
+  "requests": "2.32.5"
+}

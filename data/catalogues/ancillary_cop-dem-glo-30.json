@@ -1,0 +1,506 @@
+{
+  "type": "FeatureCollection",
+  "links": [
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/search"
+    }
+  ],
+  "features": [
+    {
+      "id": "Copernicus_DSM_COG_10_N16_00_E108_00_DEM",
+      "bbox": [
+        107.99986111111112,
+        16.000138888888888,
+        108.99986111111112,
+        17.000138888888888
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30/items/Copernicus_DSM_COG_10_N16_00_E108_00_DEM"
+        },
+        {
+          "rel": "handbook",
+          "href": "https://object.cloud.sdsc.edu/v1/AUTH_opentopography/www/metadata/Copernicus_metadata.pdf",
+          "type": "application/pdf",
+          "title": "Copernicus DEM User handbook",
+          "description": "Also includes data usage information"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N16_00_E108_00_DEM",
+          "title": "Map of item",
+          "type": "text/html"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_N16_00_E108_00_DEM.tif",
+          "title": "N16_00_E108_00",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "tilejson": {
+          "title": "TileJSON with default rendering",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N16_00_E108_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ]
+        },
+        "rendered_preview": {
+          "title": "Rendered preview",
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N16_00_E108_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "roles": [
+            "overview"
+          ],
+          "type": "image/png"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.99986111,
+              16.00013889
+            ],
+            [
+              108.99986111,
+              17.00013889
+            ],
+            [
+              107.99986111,
+              17.00013889
+            ],
+            [
+              107.99986111,
+              16.00013889
+            ],
+            [
+              108.99986111,
+              16.00013889
+            ]
+          ]
+        ]
+      },
+      "collection": "cop-dem-glo-30",
+      "properties": {
+        "gsd": 30,
+        "datetime": "2021-04-22T00:00:00Z",
+        "platform": "TanDEM-X",
+        "proj:epsg": 4326,
+        "proj:shape": [
+          3600,
+          3600
+        ],
+        "proj:transform": [
+          0.0002777777777777778,
+          0.0,
+          107.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          17.000138888888888
+        ]
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "Copernicus_DSM_COG_10_N16_00_E107_00_DEM",
+      "bbox": [
+        106.99986111111112,
+        16.000138888888888,
+        107.99986111111112,
+        17.000138888888888
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30/items/Copernicus_DSM_COG_10_N16_00_E107_00_DEM"
+        },
+        {
+          "rel": "handbook",
+          "href": "https://object.cloud.sdsc.edu/v1/AUTH_opentopography/www/metadata/Copernicus_metadata.pdf",
+          "type": "application/pdf",
+          "title": "Copernicus DEM User handbook",
+          "description": "Also includes data usage information"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N16_00_E107_00_DEM",
+          "title": "Map of item",
+          "type": "text/html"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_N16_00_E107_00_DEM.tif",
+          "title": "N16_00_E107_00",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "tilejson": {
+          "title": "TileJSON with default rendering",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N16_00_E107_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ]
+        },
+        "rendered_preview": {
+          "title": "Rendered preview",
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N16_00_E107_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "roles": [
+            "overview"
+          ],
+          "type": "image/png"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.99986111,
+              16.00013889
+            ],
+            [
+              107.99986111,
+              17.00013889
+            ],
+            [
+              106.99986111,
+              17.00013889
+            ],
+            [
+              106.99986111,
+              16.00013889
+            ],
+            [
+              107.99986111,
+              16.00013889
+            ]
+          ]
+        ]
+      },
+      "collection": "cop-dem-glo-30",
+      "properties": {
+        "gsd": 30,
+        "datetime": "2021-04-22T00:00:00Z",
+        "platform": "TanDEM-X",
+        "proj:epsg": 4326,
+        "proj:shape": [
+          3600,
+          3600
+        ],
+        "proj:transform": [
+          0.0002777777777777778,
+          0.0,
+          106.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          17.000138888888888
+        ]
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "Copernicus_DSM_COG_10_N15_00_E108_00_DEM",
+      "bbox": [
+        107.99986111111112,
+        15.000138888888888,
+        108.99986111111112,
+        16.000138888888888
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30/items/Copernicus_DSM_COG_10_N15_00_E108_00_DEM"
+        },
+        {
+          "rel": "handbook",
+          "href": "https://object.cloud.sdsc.edu/v1/AUTH_opentopography/www/metadata/Copernicus_metadata.pdf",
+          "type": "application/pdf",
+          "title": "Copernicus DEM User handbook",
+          "description": "Also includes data usage information"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N15_00_E108_00_DEM",
+          "title": "Map of item",
+          "type": "text/html"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_N15_00_E108_00_DEM.tif",
+          "title": "N15_00_E108_00",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "tilejson": {
+          "title": "TileJSON with default rendering",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N15_00_E108_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ]
+        },
+        "rendered_preview": {
+          "title": "Rendered preview",
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N15_00_E108_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "roles": [
+            "overview"
+          ],
+          "type": "image/png"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.99986111,
+              15.00013889
+            ],
+            [
+              108.99986111,
+              16.00013889
+            ],
+            [
+              107.99986111,
+              16.00013889
+            ],
+            [
+              107.99986111,
+              15.00013889
+            ],
+            [
+              108.99986111,
+              15.00013889
+            ]
+          ]
+        ]
+      },
+      "collection": "cop-dem-glo-30",
+      "properties": {
+        "gsd": 30,
+        "datetime": "2021-04-22T00:00:00Z",
+        "platform": "TanDEM-X",
+        "proj:epsg": 4326,
+        "proj:shape": [
+          3600,
+          3600
+        ],
+        "proj:transform": [
+          0.0002777777777777778,
+          0.0,
+          107.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          16.000138888888888
+        ]
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "Copernicus_DSM_COG_10_N15_00_E107_00_DEM",
+      "bbox": [
+        106.99986111111112,
+        15.000138888888888,
+        107.99986111111112,
+        16.000138888888888
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cop-dem-glo-30/items/Copernicus_DSM_COG_10_N15_00_E107_00_DEM"
+        },
+        {
+          "rel": "handbook",
+          "href": "https://object.cloud.sdsc.edu/v1/AUTH_opentopography/www/metadata/Copernicus_metadata.pdf",
+          "type": "application/pdf",
+          "title": "Copernicus DEM User handbook",
+          "description": "Also includes data usage information"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N15_00_E107_00_DEM",
+          "title": "Map of item",
+          "type": "text/html"
+        }
+      ],
+      "assets": {
+        "data": {
+          "href": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_N15_00_E107_00_DEM.tif",
+          "title": "N15_00_E107_00",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ]
+        },
+        "tilejson": {
+          "title": "TileJSON with default rendering",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N15_00_E107_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ]
+        },
+        "rendered_preview": {
+          "title": "Rendered preview",
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=cop-dem-glo-30&item=Copernicus_DSM_COG_10_N15_00_E107_00_DEM&assets=data&colormap_name=terrain&rescale=-1000%2C4000&format=png",
+          "roles": [
+            "overview"
+          ],
+          "type": "image/png"
+        }
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.99986111,
+              15.00013889
+            ],
+            [
+              107.99986111,
+              16.00013889
+            ],
+            [
+              106.99986111,
+              16.00013889
+            ],
+            [
+              106.99986111,
+              15.00013889
+            ],
+            [
+              107.99986111,
+              15.00013889
+            ]
+          ]
+        ]
+      },
+      "collection": "cop-dem-glo-30",
+      "properties": {
+        "gsd": 30,
+        "datetime": "2021-04-22T00:00:00Z",
+        "platform": "TanDEM-X",
+        "proj:epsg": 4326,
+        "proj:shape": [
+          3600,
+          3600
+        ],
+        "proj:transform": [
+          0.0002777777777777778,
+          0.0,
+          106.99986111111112,
+          0.0,
+          -0.0002777777777777778,
+          16.000138888888888
+        ]
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    }
+  ],
+  "numberReturned": 4
+}

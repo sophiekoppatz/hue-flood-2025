@@ -1,0 +1,86 @@
+{
+  "status": "provisional remote-sensing screening; not ground-validated",
+  "grid": {
+    "crs": "EPSG:32648",
+    "resolution_m": 20,
+    "bounds": [
+      717300,
+      1770240,
+      841580,
+      1852680
+    ],
+    "width": 6214,
+    "height": 4122,
+    "transform": [
+      717300,
+      20,
+      0,
+      1852680,
+      0,
+      -20
+    ],
+    "nodata": -9999
+  },
+  "event_acquisitions": 15,
+  "baseline_acquisitions": 11,
+  "largest_observed_acquisition": {
+    "acquisition_key": "2025-10-26_sentinel-1c_r18",
+    "datetime_utc": "2025-10-26T22:43:02.101265Z",
+    "datetime_vietnam": "2025-10-27 05:43",
+    "platform": "sentinel-1c",
+    "relative_orbit": 18,
+    "radar_observed_km2": 4934.7636,
+    "evaluated_km2": 1296.3928,
+    "strict_km2": 66.24520000000001,
+    "central_km2": 128.80400000000003,
+    "permissive_km2": 172.28640000000001,
+    "vv_only_km2": 138.6092
+  },
+  "union_areas_km2": {
+    "strict": 130.758,
+    "central": 173.3672,
+    "permissive": 207.69840000000002,
+    "vv_only": 202.5992
+  },
+  "monthly_union_km2": {
+    "2025-10": 150.116,
+    "2025-11": 145.2568
+  },
+  "raster_aoi_km2": 4947.5488000000005,
+  "ever_evaluated_km2": 1300.7848000000001,
+  "historical_water_km2": 369.25600000000003,
+  "steep_terrain_km2": 3302.6992,
+  "parameters": {
+    "baseline": "2025-08-01 through 2025-09-15, by platform and relative orbit",
+    "grid_m": 20,
+    "smoothing_power_window": 3,
+    "min_patch_pixels": 9,
+    "min_patch_ha": 0.36,
+    "min_baseline_count": 2,
+    "max_slope_degrees": 5,
+    "central": {
+      "vv_db_lt": -16,
+      "vh_db_lt": -22,
+      "vv_drop_db_gte": 3
+    },
+    "strict": {
+      "vv_db_lt": -17,
+      "vh_db_lt": -23,
+      "vv_drop_db_gte": 4
+    },
+    "permissive": {
+      "vv_db_lt": -15,
+      "vh_db_lt": -21,
+      "vv_drop_db_gte": 2
+    },
+    "baseline_water": "VV<-17 and VH<-23 in at least two-thirds of valid baseline dates; >=2 dates",
+    "historical_water": "ESA WorldCover2021 class80"
+  },
+  "notes": [
+    "Sensitivity variants are not confidence intervals.",
+    "Union is any detection across dates, not simultaneous flood extent.",
+    "Detection frequency is not inundation duration.",
+    "20m grid with ~60m smoothing support; not 20m independent detail.",
+    "Historic land cover overlays are not crop/building damage estimates."
+  ]
+}

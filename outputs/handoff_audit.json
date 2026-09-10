@@ -1,0 +1,7 @@
+{
+  "files": 413,
+  "bytes": 7003314138,
+  "text_files_checked": 153,
+  "findings": [],
+  "scope": "Repository upload files only; filenames/categories only for findings. This is a targeted check, not proof of absence of all sensitive information."
+}

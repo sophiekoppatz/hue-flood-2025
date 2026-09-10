@@ -1,0 +1,28 @@
+{
+  "communes": 40,
+  "bbox_wgs84": [
+    107.03435733552266,
+    15.9948930743559,
+    108.19450378402253,
+    16.743185043555066
+  ],
+  "projected_crs": "EPSG:32648",
+  "union_area_km2": 4947.524257204175,
+  "sum_commune_area_km2": 4947.524257204214,
+  "overlap_km2": 3.9108272176235914e-11,
+  "invalid_original_features": [],
+  "source_sha256": {
+    "Hue_Commune_2025.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "Hue_Commune_2025.dbf": "abc09b524452190f8ec5c5e914385f94dd207b6421692ae9d2e889939b47a1b3",
+    "Hue_Commune_2025.prj": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8",
+    "Hue_Commune_2025.sbn": "7a99feeb6ad22207401b06ba211d16dad7f3d15cc57f53e67f2d460cdf195c4a",
+    "Hue_Commune_2025.sbx": "801c0d1d9f366a827c924b6cc7388cc50337f1d587754b271940d92f5a676357",
+    "Hue_Commune_2025.shp": "967805c97c0709b08bf1cf176760e2c1bbb4b01232160c602d2df78e68b01b5b",
+    "Hue_Commune_2025.shp.xml": "03ce93e4703ed5acf5e290f5f5f903dcd2d0c07339363318337bf4ba3590a029",
+    "Hue_Commune_2025.shx": "6bc688a00a27c0a70eff4bba3191c939e147a90943b54bc5528756eaefee6ffb"
+  },
+  "notes": [
+    "Original Shape_Area field is in square degrees; areas recalculated in UTM zone 48N.",
+    "Original score, fire and landscape attributes are not used as flood observations."
+  ]
+}
