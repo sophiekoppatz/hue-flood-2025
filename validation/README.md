@@ -6,15 +6,10 @@ This folder brings together four representative pieces of work from the Hue floo
 
 | Study | Result | Browse |
 |---|---|---|
+| [Experiment 1 — photo geolocation](flood-analysis/photo-geolocation-estimate/README.md) | Estimated the location of one oblique photograph using visible landmarks and mapped the uncertainty. | [Preview map](flood-analysis/photo-geolocation-estimate/preview_map.png) |
 | [Experiment 2 — photo archive review](experiments/02-photo-archive-review.md) | Classified 21 aerial photographs by the flood evidence they show and documented what the images cannot measure. | Report |
 | [Experiment 3 — reference data audit](experiments/03-reference-data-audit.md) | Reconciled the CSV and flood/no-flood point layers and documented class and sampling limitations. | Audit summary and the validated records in the next study |
 | [Experiment 4 — validation dataset](experiments/04-validation/README.md) | Packaged the checked 88-point reference set and estimates for the 21 reference photographs. | [Preview map](experiments/04-validation/preview_map.png) · [Word report](experiments/04-validation/Hue_Validation_Report_2026-10-01.docx) |
-| [Flood analysis and satellite API](flood-analysis/README.md) | Compared official observed flood references with a supplementary Sentinel-1 RTC screen. | [Visual result package](flood-analysis/colleague-package/README.md) · [Main result map](flood-analysis/colleague-package/maps/04_cems_official_observed_flood_reference.png) |
-| [Latest task — photo geolocation](flood-analysis/photo-geolocation-estimate/README.md) | Estimated the location of one oblique photograph using visible landmarks and mapped the uncertainty. | [Preview map](flood-analysis/photo-geolocation-estimate/preview_map.png) |
-
-![Official observed flood references for three dates](flood-analysis/colleague-package/maps/04_cems_official_observed_flood_reference.png)
-
-The three mapped CEMS snapshots contain 312.39 km² (27 October), 262.87 km² (2 November), and 265.60 km² (4 November) of observed flooding within the supplied boundary. The products assess 78.39% of that boundary. The custom Sentinel-1 screen substantially under-detects the CEMS mapped flooding, so its 173.37 km² multi-date union is a supplementary screening result, not a total flood estimate.
 
 ## Satellite data from APIs
 
