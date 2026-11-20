@@ -11,20 +11,6 @@ This folder brings together four representative pieces of work from the Hue floo
 | [Experiment 3 — reference data audit](experiments/03-reference-data-audit.md) | Reconciled the CSV and flood/no-flood point layers and documented class and sampling limitations. | Audit summary and the validated records in the next study |
 | [Experiment 4 — validation dataset](experiments/04-validation/README.md) | Packaged the checked 88-point reference set and estimates for the 21 reference photographs. | [Preview map](experiments/04-validation/preview_map.png) · [Word report](experiments/04-validation/Hue_Validation_Report_2026-10-01.docx) |
 
-## Satellite data from APIs
-
-The Sentinel-1 workflow searches Microsoft Planetary Computer's [STAC API](https://planetarycomputer.microsoft.com/api/stac/v1/search) for the `sentinel-1-rtc` collection and requests temporary access signatures from its [SAS token API](https://planetarycomputer.microsoft.com/api/sas/v1/token/sentinel1euwestrtc/sentinel1-grd-rtc) before reading the VV and VH cloud-optimized GeoTIFF assets. The search window is August–November 2025; the selected analysis uses 11 pre-event baseline acquisitions and 15 event acquisitions. No API credentials or signed asset URLs are stored in this showcase.
-
-The reusable code and acquisition record are already in the main repository:
-
-- [STAC catalogue search](../scripts/inventory_sentinel.py)
-- [Sentinel-1 asset download](../scripts/download_sentinel.py)
-- [Selected acquisition manifest](../data/catalogues/selected_acquisitions.json)
-- [Recorded STAC search results](../data/catalogues/sentinel1_rtc_stac.json)
-- [Runtime and reproduction steps](../docs/HANDOFF.md#reproduction-order)
-
-The data are Sentinel-1 RTC products. Their provider-applied radiometric terrain correction is retained; the workflow does not apply a second radiometric calibration.
-
 ## How to read the results
 
 - CEMS observed extents are the primary mapped-reference comparison in this package. They cover 78.39% of the supplied study boundary; the remaining area is unassessed, not confirmed dry.
