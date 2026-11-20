@@ -1,0 +1,115 @@
+{
+  "status": "pass",
+  "method": "Direct SHP, SHX and DBF binary parsing plus ZIP checks; GDAL/OGR and ArcGIS are not used",
+  "checks": {
+    "points": {
+      "path": "C:\\Users\\Sophie\\Documents\\project_flood\\dev_HueFlood\\deliverables\\Hue_Photo_Geolocation_Estimate_2026-09-28\\hue_photo_points.shp",
+      "geometry": "Point",
+      "record_count": 4,
+      "feature_ids": [
+        "STAD_CTR",
+        "BRIDGE_C",
+        "SCENE_C",
+        "CAM_EST"
+      ],
+      "crs_epsg": 4326,
+      "extent": [
+        107.588858,
+        16.4628,
+        107.6013,
+        16.468896
+      ],
+      "binary_header": {
+        "file_code": 9994,
+        "file_length_bytes": 212,
+        "version": 1000,
+        "shape_type": 1,
+        "bbox": [
+          107.588858,
+          16.4628,
+          107.6013,
+          16.468896
+        ]
+      },
+      "dbf": {
+        "version": 3,
+        "last_update": "2026-09-28",
+        "record_count": 4,
+        "header_length": 257,
+        "record_length": 508,
+        "fields": [
+          "feat_id",
+          "kind",
+          "name",
+          "conf_pct",
+          "err_m",
+          "source",
+          "notes"
+        ]
+      },
+      "required_sidecars_present": true
+    },
+    "polygons": {
+      "path": "C:\\Users\\Sophie\\Documents\\project_flood\\dev_HueFlood\\deliverables\\Hue_Photo_Geolocation_Estimate_2026-09-28\\hue_photo_polygons.shp",
+      "geometry": "Polygon",
+      "record_count": 3,
+      "feature_ids": [
+        "STADIUM",
+        "PHOTO_EXT",
+        "CAM_UNC"
+      ],
+      "crs_epsg": 4326,
+      "extent": [
+        107.5845,
+        16.458278141335217,
+        107.60598356355915,
+        16.4765
+      ],
+      "binary_header": {
+        "file_code": 9994,
+        "file_length_bytes": 2588,
+        "version": 1000,
+        "shape_type": 5,
+        "bbox": [
+          107.5845,
+          16.458278141335217,
+          107.60598356355915,
+          16.4765
+        ]
+      },
+      "dbf": {
+        "version": 3,
+        "last_update": "2026-09-28",
+        "record_count": 3,
+        "header_length": 257,
+        "record_length": 508,
+        "fields": [
+          "feat_id",
+          "kind",
+          "name",
+          "conf_pct",
+          "err_m",
+          "source",
+          "notes"
+        ]
+      },
+      "required_sidecars_present": true
+    },
+    "manifest": {
+      "files_checked": 15,
+      "mismatches": []
+    },
+    "zip": {
+      "zip_path": "C:\\Users\\Sophie\\Documents\\project_flood\\dev_HueFlood\\deliverables\\Hue_Photo_Geolocation_Estimate_2026-09-28.zip",
+      "entries": 17,
+      "crc_test": "pass",
+      "top_level_folder": "Hue_Photo_Geolocation_Estimate_2026-09-28"
+    }
+  },
+  "limitations": [
+    "Photo geolocation is an interpretation, not survey control.",
+    "Image contains no EXIF metadata.",
+    "Scene extent and camera position are not orthorectified.",
+    "No flood-extent boundary was derived from the oblique photo."
+  ]
+}

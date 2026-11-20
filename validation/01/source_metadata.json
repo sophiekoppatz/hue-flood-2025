@@ -1,0 +1,29 @@
+{
+  "source_image": "C:\\Users\\Sophie\\Documents\\project_flood\\OneDrive_1_24.9.2026\\z7174836938657_d06717461cdbf94bb730ad43e7256e9a.jpg",
+  "source_image_filename": "z7174836938657_d06717461cdbf94bb730ad43e7256e9a.jpg",
+  "source_image_sha256": "f29a3c5866d1783fa7838f14d2af2372aed49ae10d16ff212f5dce7329f08374",
+  "image_dimensions_px": [
+    2048,
+    1365
+  ],
+  "image_exif_present": false,
+  "image_modified": false,
+  "likely_location": "Tu Do Stadium and Truong Tien Bridge, Hue, Vietnam",
+  "stadium_osm_way": "239290087",
+  "stadium_osm_tags": {
+    "leisure": "stadium",
+    "name": "Sân vận động Tự Do",
+    "name:en": "Independence Stadium",
+    "name:id": "Stadium Tu Do",
+    "name:zh": "自由体育场",
+    "sport": "soccer",
+    "wikidata": "Q5929707",
+    "wikipedia": "vi:Sân vận động Tự Do",
+    "wikipedia:en": "Independence Stadium (Vietnam)"
+  },
+  "stadium_osm_url": "https://www.openstreetmap.org/way/239290087",
+  "bridge_osm_way": "174759688",
+  "bridge_osm_url": "https://www.openstreetmap.org/way/174759688",
+  "crs": "EPSG:4326",
+  "created": "2026-09-28"
+}

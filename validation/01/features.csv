@@ -1,0 +1,8 @@
+﻿layer,feat_id,kind,name,confidence_percent,uncertainty_m,source,notes
+points,STAD_CTR,landmark_center,Tu Do Stadium center,98,20,OpenStreetMap way 239290087,Centroid of the mapped stadium outline; landmark match to the photo is very strong.
+points,BRIDGE_C,landmark_center,Truong Tien Bridge center,95,30,OpenStreetMap way 174759688,Mapped center of the distinctive bridge visible beyond the stadium.
+points,SCENE_C,scene_center_est,Approximate photo scene center,60,300,Visual interpretation of supplied oblique photo,Approximate ground center of the visible area; the photo was not orthorectified.
+points,CAM_EST,camera_ground_est,Estimated drone ground position,25,500,Visual interpretation of supplied oblique photo,Very rough ground/nadir estimate only; camera altitude and lens parameters are unknown.
+polygons,STADIUM,mapped_landmark,Tu Do Stadium outline,98,15,OpenStreetMap way 239290087,Mapped reference geometry used to anchor the photograph in Hue.
+polygons,PHOTO_EXT,scene_extent_est,Approximate visible scene envelope,45,350,Visual interpretation of supplied oblique photo,"Conservative envelope, not a flood boundary and not an orthorectified image footprint."
+polygons,CAM_UNC,camera_uncertainty,Camera-position uncertainty area,25,500,Visual interpretation of supplied oblique photo,A 500 m uncertainty area around the estimated drone ground position.
