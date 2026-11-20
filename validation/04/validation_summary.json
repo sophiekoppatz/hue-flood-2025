@@ -1,0 +1,190 @@
+{
+  "base_csv_records": 27,
+  "flood_shapefile_records": 34,
+  "noflood_shapefile_records": 27,
+  "merged_csv_records": 88,
+  "merged_csv_v2_records": 88,
+  "coordinate_matches": 88,
+  "class_matches": 88,
+  "max_coordinate_error_m": 5.455941101833044e-08,
+  "v1_v2_max_coordinate_error_m": 0.0,
+  "v1_v2_class_mismatches": 0,
+  "duplicate_coordinate_groups_12dp": 0,
+  "within_hue_boundary": 86,
+  "outside_hue_boundary": 2,
+  "class_counts": {
+    "1": 36,
+    "2": 11,
+    "3": 41
+  },
+  "flood_shapefile_header": {
+    "file_code": 9994,
+    "file_length_bytes": 1052,
+    "version": 1000,
+    "shape_type": 1,
+    "bbox": [
+      107.57879630058628,
+      16.44901177758026,
+      107.61733311492291,
+      16.47342670473848
+    ]
+  },
+  "noflood_shapefile_header": {
+    "file_code": 9994,
+    "file_length_bytes": 856,
+    "version": 1000,
+    "shape_type": 1,
+    "bbox": [
+      107.25852857054547,
+      16.256840140627066,
+      107.8286220645932,
+      16.50311531022056
+    ]
+  },
+  "flood_dbf": {
+    "version": 3,
+    "last_update": "2025-11-20",
+    "record_count": 34,
+    "header_length": 65,
+    "record_length": 11,
+    "fields": [
+      {
+        "name": "id",
+        "type": "N",
+        "length": 10,
+        "decimals": 0
+      }
+    ],
+    "overflow_cells": 34
+  },
+  "noflood_dbf": {
+    "version": 3,
+    "last_update": "2025-12-02",
+    "record_count": 27,
+    "header_length": 65,
+    "record_length": 7,
+    "fields": [
+      {
+        "name": "Id",
+        "type": "N",
+        "length": 6,
+        "decimals": 0
+      }
+    ],
+    "overflow_cells": 0
+  },
+  "flood_dbf_unique_rows": 1,
+  "noflood_dbf_unique_rows": 1,
+  "projection_checks": {
+    "flood_wgs84": true,
+    "noflood_wgs84": true
+  },
+  "source_integrity_findings": [
+    "Both shapefiles contain Point geometry and declare WGS 84.",
+    "Every source record appears in the merged CSV in the expected sequence and class.",
+    "The two merged CSV variants contain the same coordinates and classes.",
+    "The flood DBF id field contains overflow asterisks, so its attribute identifiers are unusable.",
+    "The no-flood DBF Id field is zero for every record, so it does not provide unique identifiers.",
+    "Hue_Flood_26Oct_2025.qmd stores an uninitialized numeric extent rather than the true layer extent."
+  ],
+  "commune_boundary": {
+    "record_count": 40,
+    "header": {
+      "file_code": 9994,
+      "file_length_bytes": 106504,
+      "version": 1000,
+      "shape_type": 5,
+      "bbox": [
+        107.03435733552266,
+        15.9948930743559,
+        108.19450378402253,
+        16.743185043555066
+      ]
+    },
+    "dbf": {
+      "version": 3,
+      "last_update": "2026-09-09",
+      "record_count": 40,
+      "header_length": 385,
+      "record_length": 307,
+      "fields": [
+        {
+          "name": "OBJECTID_1",
+          "type": "N",
+          "length": 10,
+          "decimals": 0
+        },
+        {
+          "name": "OBJECTID_2",
+          "type": "N",
+          "length": 10,
+          "decimals": 0
+        },
+        {
+          "name": "Name_After",
+          "type": "C",
+          "length": 100,
+          "decimals": 0
+        },
+        {
+          "name": "MEAN_Score",
+          "type": "F",
+          "length": 19,
+          "decimals": 11
+        },
+        {
+          "name": "Shape_Leng",
+          "type": "F",
+          "length": 19,
+          "decimals": 11
+        },
+        {
+          "name": "Level_Com",
+          "type": "C",
+          "length": 50,
+          "decimals": 0
+        },
+        {
+          "name": "Fire2023",
+          "type": "N",
+          "length": 5,
+          "decimals": 0
+        },
+        {
+          "name": "Fire2024",
+          "type": "N",
+          "length": 5,
+          "decimals": 0
+        },
+        {
+          "name": "Landscape",
+          "type": "C",
+          "length": 50,
+          "decimals": 0
+        },
+        {
+          "name": "Shape_Le_1",
+          "type": "F",
+          "length": 19,
+          "decimals": 11
+        },
+        {
+          "name": "Shape_Area",
+          "type": "F",
+          "length": 19,
+          "decimals": 11
+        }
+      ],
+      "overflow_cells": 0
+    },
+    "source": "C:\\Users\\Sophie\\Documents\\project_flood\\dev_HueFlood\\Hue_Commune_2025.shp"
+  },
+  "photo_geolocation": {
+    "photo_count": 21,
+    "mean_confidence_0_10": 9.304761904761905,
+    "minimum_confidence_0_10": 7.6,
+    "maximum_uncertainty_m": 600,
+    "within_hue_boundary": 21,
+    "definition": "Visible-scene reference point with circular positional uncertainty"
+  }
+}

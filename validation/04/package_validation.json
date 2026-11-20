@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "source_archive": {
+    "archive_entries": 42,
+    "byte_identical_extracted_files": 42
+  },
+  "reference_layer": {
+    "records": 88,
+    "shape_type": "Point",
+    "csv_geometry_match": 88
+  },
+  "photo_point_layer": {
+    "records": 21,
+    "shape_type": "Point",
+    "csv_geometry_match": 21
+  },
+  "photo_uncertainty_layer": {
+    "records": 21,
+    "shape_type": "Polygon",
+    "closed_centered_rings": 21
+  },
+  "logical_checks": {
+    "coordinate_matches": 88,
+    "class_matches": 88,
+    "hue_boundary_inside": 86,
+    "hue_boundary_outside_review_flags": 2,
+    "photo_estimates_inside_hue": 21
+  },
+  "missing_artifacts": []
+}
