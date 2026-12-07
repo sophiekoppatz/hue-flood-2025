@@ -1,0 +1,10 @@
+Since the Python-based web crawlers I tried are currently not working on my computer, I instructed ChatGPT to perform the simplest possible search.
+
+For this initial dataset, ChatGPT used Python with pandas. It transferred eight researched entries into a table and exported them as a CSV file.
+It is important to note the distinction: the data was not automatically collected by a crawler. ChatGPT first researched the sources and then structured them using Python.
+
+What does this code do?
+1. data: Contains the eight datasets that were researched.
+2. pandas: Converts them into a structured table.
+3. sort_values: Sorts the entries chronologically.
+4. to_csv: Creates the Excel-compatible CSV file.
