@@ -1,0 +1,97 @@
+Python Code:
+
+import pandas as pd
+
+# Initial research data about flooding in Hue, Vietnam
+data = [
+    {
+        "date": "2025-10-24",
+        "source": "DTiNews / Dan Tri",
+        "title": "Hue severely inundated by torrential rain",
+        "locations": "Hoa Chau; Quang Dien; Tay Thanh",
+        "information": "30–80 cm flooding on roads; more than 3,000 people isolated in parts of Quang Dien.",
+        "category": "Journalism",
+        "url": "https://dtinews.dantri.com.vn/vietnam-today/hue-severely-inundated-by-torrential-rain-20251024163106011.htm"
+    },
+    {
+        "date": "2025-10-27",
+        "source": "Vietnam News Agency",
+        "title": "Heavy rain and rising floods hit central region of Vietnam",
+        "locations": "Hue; Bach Ma",
+        "information": "Heavy rainfall reported in central Vietnam.",
+        "category": "News agency",
+        "url": "https://vietnam.vnanet.vn/english/english/tin-van/heavy-rain-and-rising-floods-hit-central-region-of-vietnam-412870.html"
+    },
+    {
+        "date": "2025-10-27",
+        "source": "Tuoi Tre News",
+        "title": "Heavy rain exceeding 1,300mm floods Vietnam's Hue",
+        "locations": "Bach Ma; Khe Tre; central Hue",
+        "information": "More than 1,300 mm rainfall reported at Bach Ma in less than 24 hours.",
+        "category": "Journalism",
+        "url": "https://news.tuoitre.vn/heavy-rain-exceeding-1300mm-floods-vietnams-hue-103251027155337003.htm"
+    },
+    {
+        "date": "2025-10-27",
+        "source": "Viet Nam News",
+        "title": "Record flooding hits Hue City",
+        "locations": "Phu Oc; Thuan Hoa; Kim Tra",
+        "information": "Bo River reported 0.7 m above alert level 3 at 16:00.",
+        "category": "Journalism",
+        "url": "https://vietnamnews.vn/Society/1728268/record-flooding-hits-hue-city-as-bo-river-rises-above-alert-level-3.html"
+    },
+    {
+        "date": "2025-10-30",
+        "source": "Voice of Vietnam",
+        "title": "Extreme flooding in Hue and Da Nang breaks historical records",
+        "locations": "Bo River; Phu Oc; Huong River",
+        "information": "Bo River at Phu Oc reportedly reached 5.27 m on October 29.",
+        "category": "Journalism",
+        "url": "https://english.vov.vn/en/society/extreme-flooding-in-hue-and-da-nang-breaks-historical-records-post1242089.vov"
+    },
+    {
+        "date": "2025-11-03",
+        "source": "Saigon Giai Phong",
+        "title": "Hue City braces for another severe flood",
+        "locations": "Downtown Hue; Huong River; Bo River",
+        "information": "Renewed river rises and urban flooding reported.",
+        "category": "Journalism",
+        "url": "https://en.sggp.org.vn/hue-city-braces-for-another-severe-flood-amid-ongoing-recovery-efforts-post121475.html"
+    },
+    {
+        "date": "2025-11-07",
+        "source": "Tuoi Tre News",
+        "title": "Vietnam's Hue ends historic 23-day flooding",
+        "locations": "Huong River; Bo River; Hue",
+        "information": "Retrospective report on a 23-day flood period.",
+        "category": "Journalism",
+        "url": "https://news.tuoitre.vn/vietnams-hue-ends-historic-23-day-flooding-103251107122733627.htm"
+    },
+    {
+        "date": "2025-10-30",
+        "source": "Government of Viet Nam",
+        "title": "Government dispatch on prolonged heavy rain and flooding",
+        "locations": "Bach Ma; Hue; Bo River",
+        "information": "Official document reports 1,740 mm rainfall at Bach Ma on October 27.",
+        "category": "Official disaster management",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/204-ttg.signed.pdf"
+    }
+]
+
+# Convert data into a table
+df = pd.DataFrame(data)
+
+# Sort by date
+df["date"] = pd.to_datetime(df["date"])
+df = df.sort_values("date")
+
+# Export to CSV
+df.to_csv(
+    "hue_flood_initial_dataset.csv",
+    index=False,
+    encoding="utf-8-sig"
+)
+
+print("Dataset successfully created.")
+print("Number of records:", len(df))
+print(df[["date", "source", "title"]].to_string(index=False))
