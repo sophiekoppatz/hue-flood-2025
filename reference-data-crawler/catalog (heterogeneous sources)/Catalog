@@ -1,0 +1,96 @@
+
+
+# **Quellenkatalog: Nachrichten, Wetter und Katastrophenschutz für Hochwasser in Huế**
+
+Für deinen Crawler würde ich die Quellen in drei Gruppen aufteilen: **offizielle Warn- und Messstellen**, **Katastrophenschutz und Behördenmeldungen** sowie **Nachrichtensender und Medien**. So kannst du später unterscheiden, ob eine Meldung eine amtliche Warnung, eine Messung oder einen journalistischen Bericht darstellt.
+
+Der Schwerpunkt liegt auf Huế und den Flusssystemen Hương (Parfümfluss) und Bồ. Ich habe auch internationale Stellen aufgenommen, die bei größeren Hochwasserlagen zusätzliche Lageinformationen liefern können.
+
+## **1. Lokale Wetter- und Hochwasserquellen in Huế**
+
+Für den Crawler besonders relevant
+
+| Quelle                                                           | Aufgabe und Nutzen                                                                    | Website / Zugang                                                              |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **Hue-S / HueIOC**                                               | Lokale Warnungen, Regen, Wind, Wasserstände, Überflutungsinformationen und Lagebilder | [Stadt Huế](https://hue.gov.vn/?utm_source=chatgpt.com)                       |
+| **Wetterstation Huế** (Đài Khí tượng Thủy văn TP. Huế)           | Lokale Wettervorhersagen, Starkregen- und Hochwasserwarnungen                         | [Facebook-Seite](https://www.facebook.com/ThoitietHue?utm_source=chatgpt.com) |
+| **NCHMF** – National Center for Hydro-Meteorological Forecasting | Nationale Wetter-, Starkregen-, Sturm- und Hochwasserwarnungen                        | [Offizielle Website](https://www.nchmf.gov.vn/kttv/?utm_source=chatgpt.com)   |
+| **VNDMS** – Vietnam Disaster Monitoring System                   | Nationale Überwachung von Naturgefahren und Katastrophenlagen                         | [Monitoring-Portal](https://vndms.gov.vn/?utm_source=chatgpt.com)             |
+| **Hue-S / Smart City IOC**                                       | Lokale Lageüberwachung und Verteilung von Warninformationen                           | [Offizielles Stadtportal](https://hue.gov.vn/?utm_source=chatgpt.com)         |
+
+**Warum Hue-S wichtig ist:** Huế hat ein lokales Messnetz mit automatischen Regenmessern, Windmessern, Hochwasserstationen und zusätzlichen Pegelstationen an den Flüssen Hương und Bồ. Die Daten fließen in digitale Plattformen ein; Hue-S stellt auch Radar- und Überflutungsinformationen bereit.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://hue.gov.vn\&sz=32)
+
+hue.gov.vn+1
+
+
+
+Die Wetterstation Huế nennt außerdem ihre Facebook-Seite und den nationalen Wetterdienst ausdrücklich als offizielle Informationskanäle.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://vnmha.mae.gov.vn\&sz=32)
+
+vnmha.mae.gov.vn
+
+
+
+## **2. Katastrophenschutz und Behörden**
+
+| Stelle                                                     | Funktion                                                                                             | Website                                                                                    |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Ban Chỉ huy Phòng thủ dân sự TP. Huế**                   | Städtische Katastrophenschutz- und Zivilschutzkoordination; Warnungen, Evakuierung, Einsatzmaßnahmen | [Huế Katastrophenschutz](https://pclb.hue.gov.vn/?utm_source=chatgpt.com)                  |
+| **Vietnam Disaster and Dyke Management Authority (VDDMA)** | Nationale Koordination des Hochwasser-, Deich- und Katastrophenmanagements                           | [Katastrophenschutzportal](https://phongchongthientai.mard.gov.vn/?utm_source=chatgpt.com) |
+| **National Civil Defence Steering Committee**              | Nationale Koordination von Zivilschutz und Katastrophenreaktion                                      | [Portal](https://tkcn.gov.vn/?utm_source=chatgpt.com)                                      |
+| **Regierung Vietnams**                                     | Regierungsanweisungen, Notfallmaßnahmen und offizielle Lageberichte                                  | [Government News](https://en.baochinhphu.vn/?utm_source=chatgpt.com)                       |
+| **Notruf 112**                                             | Nationale Notrufnummer für Katastrophen- und Rettungsfälle                                           | Kein Nachrichtenfeed; als Kontaktinformation führen                                        |
+
+Ein Beispiel für den Nutzen dieser Quellen: Die Regierung berichtete 2026 über Evakuierungsplanungen in Huế und den rund um die Uhr betriebenen Notruf 112.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://baochinhphu.vn\&sz=32)
+
+baochinhphu.vn
+
+
+
+## **3. Vietnamesische Nachrichten- und Fernsehsender**
+
+Für Nachrichtenmonitoring geeignet
+
+| Sender / Medium                       | Schwerpunkt                                                       | Website                                                                 |
+| ------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **VTV1 / VTV**                        | Staatliches Fernsehen, Nachrichten, Katastrophenberichte          | [VTV English](https://english.vtv.vn/?utm_source=chatgpt.com)           |
+| **VNews / Vietnam News Agency (VNA)** | Nachrichtenagentur, offizielle Meldungen, Lageberichte            | [VNA English](https://news.vnanet.vn/en/?utm_source=chatgpt.com)        |
+| **VietnamPlus**                       | Nachrichtenagentur, Hochwasser, Regierung und regionale Berichte  | [VietnamPlus](https://en.vietnamplus.vn/?utm_source=chatgpt.com)        |
+| **Vietnam News**                      | Englischsprachige Berichte über Huế und Zentralvietnam            | [Vietnam News](https://vietnamnews.vn/?utm_source=chatgpt.com)          |
+| **VOV – Voice of Vietnam**            | Radio und Online-Nachrichten, aktuelle Katastrophenmeldungen      | [VOV English](https://english.vov.vn/en/?utm_source=chatgpt.com)        |
+| **Báo Chính phủ**                     | Regierungsnachrichten, Anweisungen und amtliche Meldungen         | [Regierungsnachrichten](https://baochinhphu.vn/?utm_source=chatgpt.com) |
+| **Huế Ngày Nay**                      | Lokale Nachrichten aus Huế, Stadtentwicklung und Wetterereignisse | [Huế Ngày Nay](https://huengaynay.vn/?utm_source=chatgpt.com)           |
+| **Dân Trí**                           | Landesweite Nachrichten und Berichte über Naturkatastrophen       | [Dân Trí](https://dantri.com.vn/?utm_source=chatgpt.com)                |
+
+Für den Crawler würde ich insbesondere VNA, VietnamPlus, VTV, VOV und Huế Ngày Nay aufnehmen. Damit erhältst du sowohl überregionale als auch lokale Perspektiven.
+
+Ein konkretes Beispiel: Vietnam News berichtete über die Integration von Radardaten in Hue-S und die Nutzung der Plattform für Regen-, Wind- und Hochwasserinformationen.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://vietnamnews.vn\&sz=32)
+
+vietnamnews.vn
+
+
+
+## **4. Internationale Warn- und Katastrophenschutzsysteme**
+
+Diese Quellen sind als Ergänzung sinnvoll, wenn sich eine Hochwasserlage über Huế hinaus ausweitet oder internationale Lageberichte benötigt werden.
+
+| Organisation                                                                | Nutzen für Huế                                                          | Website                                                                                                  |
+| --------------------------------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| **GDACS** – Global Disaster Alert and Coordination System                   | Internationale Warnungen zu größeren Überschwemmungen und Wirbelstürmen | [GDACS Alerts](https://www.gdacs.org/Alerts/?utm_source=chatgpt.com)                                     |
+| **ASEAN AHA Centre**                                                        | Katastropheninformationen und Lageberichte für Südostasien              | [AHA Centre](https://ahacentre.org/?utm_source=chatgpt.com)                                              |
+| **WMO** – World Meteorological Organization                                 | Internationale Wetter- und Sturmwarnungen                               | [WMO](https://wmo.int/?utm_source=chatgpt.com)                                                           |
+| **Mekong River Commission**                                                 | Flusspegel und Hochwasserinformationen für das Mekonggebiet             | [MRC Flood Forecasting](https://www.mrcmekong.org/flood-and-drought-forecasting/?utm_source=chatgpt.com) |
+| **ReliefWeb / UN OCHA**                                                     | Humanitäre Lageberichte und Katastrophenfolgen                          | [Vietnam Reports](https://reliefweb.int/country/vnm?utm_source=chatgpt.com)                              |
+| **IFRC** – International Federation of Red Cross and Red Crescent Societies | Hilfsmaßnahmen und Katastrophenberichte                                 | [IFRC GO](https://go.ifrc.org/?utm_source=chatgpt.com)                                                   |
+| **Copernicus Emergency Management Service**                                 | Satellitengestützte Hochwasser- und Schadenskartierung                  | [Copernicus EMS](https://emergency.copernicus.eu/?utm_source=chatgpt.com)                                |
+| **NASA Disasters**                                                          | Satellitenbeobachtung und großräumige Naturkatastrophen                 | [NASA Disasters](https://disasters.nasa.gov/?utm_source=chatgpt.com)                                     |
+| **NOAA**                                                                    | Satelliten- und Sturmbeobachtung im Pazifikraum                         | [NOAA](https://www.noaa.gov/?utm_source=chatgpt.com)                                                     |
+
+Hinweis: Die Mekong River Commission ist keine direkte Pegelquelle für Huế. Sie ist eher für regionale Vergleiche und die Beobachtung des Mekonggebiets geeignet.
