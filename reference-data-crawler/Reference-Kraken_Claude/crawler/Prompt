@@ -1,0 +1,15 @@
+Prompt in Clode Pro:
+
+,,hey, I have a flood project in hue, vietnam and now I need a web crawler for all up to date and relevant news (like reports or images) about the flood.
+
+First, this is my repository, just in case you need it: 
+https://github.com/sophiekoppatz/hue-flood-2025.git
+
+The sources to use for the crawler is listed in the .txt data. Please first use these. Also try social media: X, Instagram, Facebook and Tiktok. Let me know if you need an account access for that.
+
+Use Reference Kraken on the supplied sources but only for the Huế floods!
+Retain the source link, publisher, reuse terms and retrieval date. Record the observation date separately
+from publication. Propose a label, explain the evidence and leave unknowns blank. Link reposts and update one review ticket
+per project, site and event. Keep unresolved cases separate. Return a review table with the source links and one question per open case. Wait for a human decision before exporting any reference for map validation.''
+
+attached data: ,,catalog_from_heterogeneous_sources'' , Reference Kraken workflow 
