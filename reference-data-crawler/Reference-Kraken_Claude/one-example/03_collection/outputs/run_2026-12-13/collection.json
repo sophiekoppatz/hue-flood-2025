@@ -1,0 +1,31 @@
+{
+  "collection": "hue_single_case",
+  "created_at": "2026-12-13T12:39:48+00:00",
+  "records": [
+    {
+      "evidence_id": "HUE-001",
+      "source_id": "SRC-HUE-001",
+      "site_id": "SITE-HUE-001",
+      "canonical_url": "https://e.vnexpress.net/photo/environment/torrential-rain-and-dam-discharge-flood-hue-4956219.html",
+      "source_item_id": "4956219",
+      "needs_rereview": false,
+      "snapshots": [
+        {
+          "retrieved_at_utc": "2026-12-13T12:39:48+00:00",
+          "html_sha256": "81e119ca47ccb13e12b081e1ccd4b7bcaedec085ec41d053f0d3cf9a53c43f5d",
+          "metadata_file": "outputs\\run_2026-12-13\\metadata_1.json",
+          "tracked": {
+            "title": "Torrential rain and dam discharge flood Hue",
+            "byline": "",
+            "published_display": "October 26, 2025 | 08:18 pm PT",
+            "published_meta": "2025-10-27 11:18 + 07:00",
+            "caption": "",
+            "media_url_base": "",
+            "copyright_text": "© Copyright 1997-2026 VnExpress.net. All rights reserved."
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-13T12:39:48+00:00"
+}

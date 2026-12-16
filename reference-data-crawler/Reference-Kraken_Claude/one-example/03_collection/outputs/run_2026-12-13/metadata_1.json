@@ -1,0 +1,38 @@
+{
+  "evidence_id": "HUE-001",
+  "source_id": "SRC-HUE-001",
+  "site_id": "SITE-HUE-001",
+  "page_url": "https://e.vnexpress.net/photo/environment/torrential-rain-and-dam-discharge-flood-hue-4956219.html",
+  "canonical_url": "https://e.vnexpress.net/photo/environment/torrential-rain-and-dam-discharge-flood-hue-4956219.html",
+  "retrieved_at_utc": "2026-12-13T12:39:48+00:00",
+  "http_status": 200,
+  "final_url": "https://e.vnexpress.net/photo/environment/torrential-rain-and-dam-discharge-flood-hue-4956219.html",
+  "content_type": "text/html; charset=UTF-8",
+  "html_sha256": "81e119ca47ccb13e12b081e1ccd4b7bcaedec085ec41d053f0d3cf9a53c43f5d",
+  "html_snapshot": "outputs\\run_2026-12-13\\snapshots\\81e119ca47ccb13e12b081e1ccd4b7bcaedec085ec41d053f0d3cf9a53c43f5d.html",
+  "title": "Torrential rain and dam discharge flood Hue",
+  "byline": "",
+  "published_display": "October 26, 2025 | 08:18 pm PT",
+  "published_meta": "2025-10-27 11:18 + 07:00",
+  "caption": "",
+  "media_url": "",
+  "media_url_base": "",
+  "media_filename_unix_times_utc": [],
+  "media_filename_note": "",
+  "photo_credit": "",
+  "copyright_text": "© Copyright 1997-2026 VnExpress.net. All rights reserved.",
+  "source_item_id": "4956219",
+  "og_url": "https://e.vnexpress.net/photo/environment/torrential-rain-and-dam-discharge-flood-hue-4956219.html",
+  "n_images_on_page": 36,
+  "parser_warnings": [
+    "no photo whose caption contains 'luong dinh'",
+    "byline not found"
+  ],
+  "fixed_by_collector": {
+    "capture_date": "",
+    "capture_time": "",
+    "camera_point": "",
+    "footprint": "",
+    "note": "Not in the source. Filled only by a human reviewer."
+  }
+}

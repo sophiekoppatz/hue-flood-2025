@@ -1,0 +1,16 @@
+{
+  "collector": "collect_hue001.py",
+  "collector_version": "0.1.1",
+  "started_at": "2026-12-13T12:41:45+00:00",
+  "evidence_id": "HUE-001",
+  "page_url": "https://e.vnexpress.net/photo/environment/torrential-rain-and-dam-discharge-flood-hue-4956219.html",
+  "mode": "http",
+  "status": "new_record",
+  "collection_record_count": 1,
+  "record_appended": true,
+  "snapshot_added": true,
+  "warnings": [],
+  "error": "",
+  "html_sha256": "81e119ca47ccb13e12b081e1ccd4b7bcaedec085ec41d053f0d3cf9a53c43f5d",
+  "finished_at": "2026-12-13T12:41:47+00:00"
+}
