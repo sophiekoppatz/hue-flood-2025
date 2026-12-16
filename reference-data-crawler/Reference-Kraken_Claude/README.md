@@ -8,7 +8,7 @@ workflow (project scope → source access → extraction → Python checks → h
 
 ```bash
 pip install requests beautifulsoup4 lxml pillow          # + geopandas shapely for GeoPackage export
-cd reference-data-crawler/Reference-Kraken_Claude
+cd reference-data-crawler/kraken_crawler
 export KRAKEN_CONTACT="your-email"                       # sent in the User-Agent
 
 python -m kraken register          # catalogue (../catalog_from_heterogeneous_sources) -> config/sources.json
