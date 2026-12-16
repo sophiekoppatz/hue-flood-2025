@@ -1,0 +1,541 @@
+[
+  {
+    "ticket_id": "HUEFL-EVT-2025-11-an-cuu-vy-da-wards",
+    "project_id": "hue_floods",
+    "site_id": "an-cuu-vy-da-wards",
+    "event_id": "EVT-2025-11",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "reported only",
+    "observation_dates": [
+      "2025-11-17 morning"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-31af8131ad"
+    ],
+    "obs_ids": [
+      "OBS-709d6f3481"
+    ],
+    "evidence_hash": "f270ec7fa9f9",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-cau-lon-bui-thi-xuan",
+    "project_id": "hue_floods",
+    "site_id": "cau-lon-bui-thi-xuan",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-10-29 morning"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-0286cdcbd2"
+    ],
+    "obs_ids": [
+      "OBS-5c114c85dd"
+    ],
+    "evidence_hash": "e84affd6760c",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-11-da-vien-islet",
+    "project_id": "hue_floods",
+    "site_id": "da-vien-islet",
+    "event_id": "EVT-2025-11",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-11-17"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-5491b742b0"
+    ],
+    "obs_ids": [
+      "OBS-80690b68ff"
+    ],
+    "evidence_hash": "0ca3d5bd7dcc",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-dap-da-bridge",
+    "project_id": "hue_floods",
+    "site_id": "dap-da-bridge",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-10-26 night"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-bc98d5e73b"
+    ],
+    "obs_ids": [
+      "OBS-ae14148a56"
+    ],
+    "evidence_hash": "4e6cfe1a148a",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-06-gauge-huong-unnamed",
+    "project_id": "hue_floods",
+    "site_id": "gauge-huong-unnamed",
+    "event_id": "EVT-2025-06",
+    "proposed_label": "",
+    "label_conflict": "no",
+    "label_strength": "",
+    "observation_dates": [
+      "2025-06-13"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-0fc56f1753"
+    ],
+    "obs_ids": [
+      "OBS-df06bd9dc0"
+    ],
+    "evidence_hash": "0c2f4f08ef4b",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-gauge-huong-unnamed",
+    "project_id": "hue_floods",
+    "site_id": "gauge-huong-unnamed",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "",
+    "label_conflict": "no",
+    "label_strength": "",
+    "observation_dates": [
+      "2025-10-28 09:00",
+      "2025-10-29 20:00",
+      "2025-10-29 early morning",
+      "2025-11-02 afternoon"
+    ],
+    "n_observations": 4,
+    "n_items": 4,
+    "n_independent_sources": 4,
+    "item_ids": [
+      "ITM-0286cdcbd2",
+      "ITM-47a7959e28",
+      "ITM-83d2c113b7",
+      "ITM-d2e7c73481"
+    ],
+    "obs_ids": [
+      "OBS-a1166222fd",
+      "OBS-ab0448652b",
+      "OBS-c35a1914d5",
+      "OBS-d93b48236e"
+    ],
+    "evidence_hash": "8a98e7bad20e",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-11-gauge-kim-long",
+    "project_id": "hue_floods",
+    "site_id": "gauge-kim-long",
+    "event_id": "EVT-2025-11",
+    "proposed_label": "",
+    "label_conflict": "no",
+    "label_strength": "",
+    "observation_dates": [
+      "2025-11-17"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-5491b742b0"
+    ],
+    "obs_ids": [
+      "OBS-9a1d2af54f"
+    ],
+    "evidence_hash": "b2f9e929716d",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2026-11-gauge-kim-long",
+    "project_id": "hue_floods",
+    "site_id": "gauge-kim-long",
+    "event_id": "EVT-2026-11",
+    "proposed_label": "",
+    "label_conflict": "no",
+    "label_strength": "",
+    "observation_dates": [
+      "2026-11-21 13:00",
+      "2026-11-26 07:00"
+    ],
+    "n_observations": 2,
+    "n_items": 2,
+    "n_independent_sources": 2,
+    "item_ids": [
+      "ITM-6714b46272",
+      "ITM-a764fc2088"
+    ],
+    "obs_ids": [
+      "OBS-0aeebf19b9",
+      "OBS-ec4322a014"
+    ],
+    "evidence_hash": "769f29fac609",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-gauge-phu-oc",
+    "project_id": "hue_floods",
+    "site_id": "gauge-phu-oc",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "",
+    "label_conflict": "no",
+    "label_strength": "",
+    "observation_dates": [
+      "2025-10-27 16:00"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-3c9aae8cb6"
+    ],
+    "obs_ids": [
+      "OBS-e70f561ca0"
+    ],
+    "evidence_hash": "04fdcf7a147a",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-11-gauge-phu-oc",
+    "project_id": "hue_floods",
+    "site_id": "gauge-phu-oc",
+    "event_id": "EVT-2025-11",
+    "proposed_label": "",
+    "label_conflict": "no",
+    "label_strength": "",
+    "observation_dates": [
+      "2025-11-17"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-31af8131ad"
+    ],
+    "obs_ids": [
+      "OBS-93e78aefe8"
+    ],
+    "evidence_hash": "1457312058ba",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-11-hoa-chau-ward",
+    "project_id": "hue_floods",
+    "site_id": "hoa-chau-ward",
+    "event_id": "EVT-2025-11",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "reported only",
+    "observation_dates": [
+      "2025-11-17 morning"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-31af8131ad"
+    ],
+    "obs_ids": [
+      "OBS-0d1438ea14"
+    ],
+    "evidence_hash": "c5384622f511",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-hue-city-general",
+    "project_id": "hue_floods",
+    "site_id": "hue-city-general",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-10-28 afternoon",
+      "2025-10-30 early morning",
+      "2025-11-06"
+    ],
+    "n_observations": 3,
+    "n_items": 3,
+    "n_independent_sources": 3,
+    "item_ids": [
+      "ITM-30987bfee6",
+      "ITM-6c9931cd95",
+      "ITM-8e6eac13f8"
+    ],
+    "obs_ids": [
+      "OBS-3dd6baa9bc",
+      "OBS-43561ea33b",
+      "OBS-55e2a11e5e"
+    ],
+    "evidence_hash": "a4cf2c4e0ca1",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-11-hue-city-general",
+    "project_id": "hue_floods",
+    "site_id": "hue-city-general",
+    "event_id": "EVT-2025-11",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "reported only",
+    "observation_dates": [
+      "2025-11-17 early hours",
+      "2025-11-17 morning"
+    ],
+    "n_observations": 2,
+    "n_items": 2,
+    "n_independent_sources": 2,
+    "item_ids": [
+      "ITM-b7a711c826",
+      "ITM-c0888f5326"
+    ],
+    "obs_ids": [
+      "OBS-c47428f859",
+      "OBS-c9b74ad4c3"
+    ],
+    "evidence_hash": "fc276084bf6f",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2026-10-hue-city-general",
+    "project_id": "hue_floods",
+    "site_id": "hue-city-general",
+    "event_id": "EVT-2026-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "reported only",
+    "observation_dates": [
+      "2026-10-09",
+      "2026-10-28 17:00",
+      "2026-10-30 15:00"
+    ],
+    "n_observations": 3,
+    "n_items": 3,
+    "n_independent_sources": 3,
+    "item_ids": [
+      "ITM-71a5344fd8",
+      "ITM-acba138b5e",
+      "ITM-c315581fa9"
+    ],
+    "obs_ids": [
+      "OBS-10935f7522",
+      "OBS-26810d9942",
+      "OBS-7c383e5d60"
+    ],
+    "evidence_hash": "3c8819945d76",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2026-11-hue-city-general",
+    "project_id": "hue_floods",
+    "site_id": "hue-city-general",
+    "event_id": "EVT-2026-11",
+    "proposed_label": "",
+    "label_conflict": "no",
+    "label_strength": "",
+    "observation_dates": [
+      "2026-11-13 07:00",
+      "2026-11-27"
+    ],
+    "n_observations": 2,
+    "n_items": 2,
+    "n_independent_sources": 2,
+    "item_ids": [
+      "ITM-22f9909048",
+      "ITM-a977173108"
+    ],
+    "obs_ids": [
+      "OBS-5c4d2d78e1",
+      "OBS-eb79978b2a"
+    ],
+    "evidence_hash": "53192a062cb7",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-11-huong-south-bank-parks",
+    "project_id": "hue_floods",
+    "site_id": "huong-south-bank-parks",
+    "event_id": "EVT-2025-11",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-11-17"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-5491b742b0"
+    ],
+    "obs_ids": [
+      "OBS-db5d949187"
+    ],
+    "evidence_hash": "3c1993581bac",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-imperial-city",
+    "project_id": "hue_floods",
+    "site_id": "imperial-city",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-10-28",
+      "2025-10-29 afternoon"
+    ],
+    "n_observations": 3,
+    "n_items": 3,
+    "n_independent_sources": 3,
+    "item_ids": [
+      "ITM-0f566baa6e",
+      "ITM-c76785dcf1",
+      "ITM-cd470bd3a8"
+    ],
+    "obs_ids": [
+      "OBS-20e3a1f91d",
+      "OBS-665ac18090",
+      "OBS-6f21f9d29a"
+    ],
+    "evidence_hash": "4639ff55283f",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-le-loi-peoples-committee",
+    "project_id": "hue_floods",
+    "site_id": "le-loi-peoples-committee",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "reported only",
+    "observation_dates": [
+      "2025-10-28 morning"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-c76785dcf1"
+    ],
+    "obs_ids": [
+      "OBS-a98c9548de"
+    ],
+    "evidence_hash": "8c9ce1cccf24",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-mai-thuc-loan-le-thanh-ton",
+    "project_id": "hue_floods",
+    "site_id": "mai-thuc-loan-le-thanh-ton",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "reported only",
+    "observation_dates": [
+      "2025-10-26 night"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-bc98d5e73b"
+    ],
+    "obs_ids": [
+      "OBS-9a0ae7bee3"
+    ],
+    "evidence_hash": "c01ae8d4b18f",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-nghenh-luong-dinh",
+    "project_id": "hue_floods",
+    "site_id": "nghenh-luong-dinh",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-10-27 morning"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-bc98d5e73b"
+    ],
+    "obs_ids": [
+      "OBS-52ca8f95e6"
+    ],
+    "evidence_hash": "836fa1c2f982",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  },
+  {
+    "ticket_id": "HUEFL-EVT-2025-10-to-huu-ba-trieu-streets",
+    "project_id": "hue_floods",
+    "site_id": "to-huu-ba-trieu-streets",
+    "event_id": "EVT-2025-10",
+    "proposed_label": "flooded",
+    "label_conflict": "no",
+    "label_strength": "visible",
+    "observation_dates": [
+      "2025-10-28 11:00"
+    ],
+    "n_observations": 1,
+    "n_items": 1,
+    "n_independent_sources": 1,
+    "item_ids": [
+      "ITM-83d2c113b7"
+    ],
+    "obs_ids": [
+      "OBS-d8226e9920"
+    ],
+    "evidence_hash": "756146014c54",
+    "evidence_changed": "no",
+    "status": "awaiting_human_review"
+  }
+]

@@ -1,0 +1,31 @@
+﻿source_id,name,url,checked_at,login_required,collection_method,robots_allows,http_status,decision,restriction,fallback
+SRC-hue-s-hueioc,Hue-S / HueIOC / Hue-S / Smart City IOC,https://hue.gov.vn/,2026-12-13T16:58:33+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-wetterstation-hue-dai-khi-tuong-thuy-van,Wetterstation Huế (Đài Khí tượng Thủy văn TP. Huế),https://facebook.com/thoitiethue,2026-12-13T16:58:37+00:00,no,,no,200,blocked,robots.txt disallows this path,"Use the source's RSS/API if published, or a supplied export."
+SRC-nchmf-national-center-for-hydro-meteorol,NCHMF – National Center for Hydro-Meteorological Forecasting,https://nchmf.gov.vn/kttv,2026-12-13T16:58:39+00:00,,,,,blocked,Unreachable from crawler host: ConnectTimeout,"Run the crawler from a machine with access, or use web-search discovery."
+SRC-vndms-vietnam-disaster-monitoring-system,VNDMS – Vietnam Disaster Monitoring System,https://vndms.gov.vn/,2026-12-13T16:58:59+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-ban-chi-huy-phong-thu-dan-su-tp-hue,Ban Chỉ huy Phòng thủ dân sự TP. Huế,https://pclb.hue.gov.vn/,2026-12-13T16:59:01+00:00,,,yes,,blocked,Unreachable from crawler host: ReadTimeout,"Run the crawler from a machine with access, or use web-search discovery."
+SRC-vietnam-disaster-and-dyke-management-aut,Vietnam Disaster and Dyke Management Authority (VDDMA),https://phongchongthientai.mard.gov.vn/,2026-12-13T16:59:23+00:00,,,,,blocked,Unreachable from crawler host: ConnectTimeout,"Run the crawler from a machine with access, or use web-search discovery."
+SRC-national-civil-defence-steering-committe,National Civil Defence Steering Committee,https://tkcn.gov.vn/,2026-12-13T16:59:45+00:00,,,,,blocked,Unreachable from crawler host: SSLError,"Run the crawler from a machine with access, or use web-search discovery."
+SRC-regierung-vietnams,Regierung Vietnams,https://en.baochinhphu.vn/,2026-12-13T16:59:46+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-notruf-112,Notruf 112,,2026-12-13T16:59:51+00:00,,,,,not_applicable,Contact information only (no feed).,
+SRC-vtv1-vtv,VTV1 / VTV,https://english.vtv.vn/,2026-12-13T16:59:51+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-vnews-vietnam-news-agency-vna,VNews / Vietnam News Agency (VNA),https://news.vnanet.vn/en,2026-12-13T16:59:53+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-vietnamplus,VietnamPlus,https://en.vietnamplus.vn/,2026-12-13T16:59:57+00:00,no,feed,yes,200,allowed,,
+SRC-vietnam-news,Vietnam News,https://vietnamnews.vn/,2026-12-13T16:59:59+00:00,no,feed,yes,200,allowed,,
+SRC-vov-voice-of-vietnam,VOV – Voice of Vietnam,https://english.vov.vn/en,2026-12-13T16:59:59+00:00,no,feed,yes,200,allowed,,
+SRC-bao-chinh-phu,Báo Chính phủ,https://baochinhphu.vn/,2026-12-13T17:00:01+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-hue-ngay-nay,Huế Ngày Nay,https://huengaynay.vn/,2026-12-13T17:00:03+00:00,no,feed,yes,200,allowed,,
+SRC-dan-tri,Dân Trí,https://dantri.com.vn/,2026-12-13T17:00:05+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-gdacs-global-disaster-alert-and-coordina,GDACS – Global Disaster Alert and Coordination System,https://gdacs.org/alerts,2026-12-13T17:00:07+00:00,no,feed,yes,200,allowed,,
+SRC-asean-aha-centre,ASEAN AHA Centre,https://ahacentre.org/,2026-12-13T17:00:27+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-wmo-world-meteorological-organization,WMO – World Meteorological Organization,https://wmo.int/,2026-12-13T17:00:29+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-mekong-river-commission,Mekong River Commission,https://mrcmekong.org/flood-and-drought-forecasting,2026-12-13T17:00:31+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-reliefweb-un-ocha,ReliefWeb / UN OCHA,https://reliefweb.int/country/vnm,2026-12-13T17:00:37+00:00,no,feed,yes,200,allowed,,
+SRC-ifrc-international-federation-of-red-cro,IFRC – International Federation of Red Cross and Red Crescent Societies,https://go.ifrc.org/,2026-12-13T17:00:38+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-copernicus-emergency-management-service,Copernicus Emergency Management Service,https://emergency.copernicus.eu/,2026-12-13T17:00:38+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-nasa-disasters,NASA Disasters,https://disasters.nasa.gov/,2026-12-13T17:00:40+00:00,no,sitemap+article pages,yes,200,allowed,,
+SRC-noaa,NOAA,https://noaa.gov/,2026-12-13T17:00:42+00:00,no,,yes,403,blocked,HTTP 403,Retry later; or use web-search discovery and fetch articles individually.
+SRC-x-twitter,X (Twitter),https://x.com,2026-12-13T17:01:25+00:00,yes,"X API v2 (paid tier, bearer token)",,,blocked,Automated scraping is prohibited by X terms; use the official API only. No approved API credential (X_BEARER_TOKEN) configured.,Account owner exports posts manually (URL list or platform data export) into seed/; or apply for the official research API.
+SRC-facebook-incl-dai-kttv-hue-page,Facebook (incl. Đài KTTV Huế page),https://www.facebook.com/ThoitietHue,2026-12-13T17:01:25+00:00,yes,Meta Content Library / API (researcher application) or manual export by account owner,,,blocked,Automated collection without Meta permission is prohibited. No approved API credential (META_CONTENT_LIBRARY_TOKEN) configured.,Account owner exports posts manually (URL list or platform data export) into seed/; or apply for the official research API.
+SRC-instagram,Instagram,https://www.instagram.com,2026-12-13T17:01:25+00:00,yes,Meta Content Library / API (researcher application),,,blocked,Automated collection without Meta permission is prohibited. No approved API credential (META_CONTENT_LIBRARY_TOKEN) configured.,Account owner exports posts manually (URL list or platform data export) into seed/; or apply for the official research API.
+SRC-tiktok,TikTok,https://www.tiktok.com,2026-12-13T17:01:25+00:00,yes,TikTok Research API (academic application),,,blocked,Scraping is prohibited; Research API needs approval. No approved API credential (TIKTOK_RESEARCH_TOKEN) configured.,Account owner exports posts manually (URL list or platform data export) into seed/; or apply for the official research API.
