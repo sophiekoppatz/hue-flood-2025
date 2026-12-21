@@ -1,0 +1,31 @@
+To rerun the skill, you need only **one script**: `check_case_outputs.py`. Everything else is either optional or was a temporary helper.
+
+**Needed**
+
+| Script | Where (GitHub) | Why |
+|---|---|---|
+| `check_case_outputs.py` | `reference-data-crawler/Reference-Kraken_Claude/skill/scripts` | Checks the format of every run's outputs. Uses only standard Python |
+
+The skill also needs its instruction and template files: `SKILL.md`, `references/` and `templates/`. These aren't scripts, but without them the skill doesn't work.
+
+**Optional, reused from the project**
+
+| Script | Where (GitHub) | When it helps |
+|---|---|---|
+| `collect_hue001.py` | `reference-data-crawler/Reference-Kraken_Claude/one-example/03_collection` | Re-fetching the HUE-001 page with a frozen HTML copy. It is built for that one page only |
+| `kraken_pilot.py` | `.reference-data-crawler/Reference-Kraken_Claude/skill/scripts` | Read-only audit of the crawler data (`--crawler kraken_crawler`) |
+| `kraken` crawler CLI | `reference-data-crawler/Reference-Kraken_Claude/crawler/kraken` | Source access check and crawling new articles |
+
+**Not saved:** in the HUE-001 run I also wrote six small helper scripts:
+- `hue001_pages.py`
+- `hue001_images.py`
+- `hue001_captions.py`
+- `hue001_gauge.py`
+- `hue001_nchmf.py`
+- `hue001_write_csv.py`
+
+They did page reading, mapping image file names to times, gauge lookups and CSV writing. They sit only in the temporary session scratchpad, which can be cleared. A new run would write similar scripts again, so the result could differ slightly. The run log describes what each one did, but not their exact code.
+
+**Python packages:** `check_case_outputs.py` and `kraken_pilot.py` need nothing extra. The collector, the crawler and the page-reading helpers need `requests`, `beautifulsoup4` and `lxml`, which are already installed on your machine.
+
+If you want reruns to be exactly reproducible, I can make general versions of those helpers (read a page's dates and captions, decode image file names, write `observations.csv`) and save them in the skill's `scripts/` folder.
