@@ -1,0 +1,31 @@
+{
+  "collection": "hue_single_case",
+  "created_at": "2026-12-20T23:44:28+00:00",
+  "records": [
+    {
+      "evidence_id": "HUE-001",
+      "source_id": "SRC-HUE-001",
+      "site_id": "SITE-HUE-001",
+      "canonical_url": "https://e.vnexpress.net/photo/environment/torrential-rain-and-dam-discharge-flood-hue-4956219.html",
+      "source_item_id": "4956219",
+      "needs_rereview": false,
+      "snapshots": [
+        {
+          "retrieved_at_utc": "2026-12-20T23:44:28+00:00",
+          "html_sha256": "318774bdce564cd95394b45787270cb82a931c3b08716abe80b3f741f1bad4a7",
+          "metadata_file": "..\\reference_kraken_runs\\HUE-001\\2026-12-21_run1\\collector\\metadata_1.json",
+          "tracked": {
+            "title": "Torrential rain and dam discharge flood Hue",
+            "byline": "By Vo Thanh",
+            "published_display": "October 26, 2025 | 08:18 pm PT",
+            "published_meta": "2025-10-27 11:18 + 07:00",
+            "caption": "Luong Dinh Pavillion in front of Hue Imperial City is flooded by 0.5 meter on Monday morning. Floodwaters overflew into the imperial city on Sunday night, flooding many streets like Mai Thuc Loan and Le Thanh Ton. Central Vietnam has received heavy downpours since Oct. 25 due to the impact of a cold air mass, in combination with a tropical convergence zone and the eastern winds. Many places in Hue were dumped 150-200 mm rainfall between 7 p.m. on Sunday and 7 a.m. on Monday, while some stations have recorded more than 500 mm.",
+            "media_url_base": "https://vcdn1-vnexpress.vnecdn.net/2025/10/27/1_1761530156-1761531920.jpg",
+            "copyright_text": "© Copyright 1997-2026 VnExpress.net. All rights reserved."
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-20T23:44:28+00:00"
+}
